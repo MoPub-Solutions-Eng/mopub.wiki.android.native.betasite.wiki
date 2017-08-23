@@ -4,7 +4,7 @@ For more details on other supported integration methods, please check out the [N
 Before integrating native ads, follow the steps in our [Android Getting Started Guide]() to create a MoPub account & integrate the MoPub SDK into your project.
 Additionally, check the [Best Practices]() for guidelines on how native ads should be displayed in your app.
 # Requesting Native Ads
-The first step to request a native ad is to create a `MoPubNative` instance, which will be used to register ad listeners, and ad renderers, and to make ad requests. To instantiate your MoPubNative instance, specify a Context object, an ad unit ID of type String, and a `MoPubNativeNetworkListener` object that will be used to listen to ad load successes/failures.
+1. The first step to request a native ad is to create a `MoPubNative` instance, which will be used to register ad listeners, and ad renderers, and to make ad requests. To instantiate your MoPubNative instance, specify a Context object, an ad unit ID of type String, and a `MoPubNativeNetworkListener` object that will be used to listen to ad load successes/failures.
 ```java
 moPubNativeNetworkListener = new MoPubNative.MoPubNativeNetworkListener() {
 ...
@@ -19,7 +19,7 @@ It will always return a static MoPub native creative.
 ------------
 
 
-Create an XML layout, specifying how ad assets should be organized. As an example, [this]() layout contains  a standard hierarchy of our ad assets It will be used when we create our `ViewBinder` in the next step.
+2. Create an XML layout, specifying how ad assets should be organized. As an example, [this]() layout contains  a standard hierarchy of our ad assets It will be used when we create our `ViewBinder` in the next step.
 
 
 ![](https://user-images.githubusercontent.com/6625982/29527422-6f466770-86cb-11e7-9934-1e982c2a3b95.png)
@@ -29,7 +29,7 @@ Create an XML layout, specifying how ad assets should be organized. As an exampl
 
 
 
-Create a `ViewBinder` object to bind our layout XML and the ad's assets. We will use the XML layout created in step 2.
+3. Create a `ViewBinder` object to bind our layout XML and the ad's assets. We will use the XML layout created in step 2.
 
 ```java
         viewBinder = new ViewBinder.Builder(R.layout.native_ad_layout)
@@ -44,7 +44,7 @@ Create a `ViewBinder` object to bind our layout XML and the ad's assets. We will
 ------------
 
 
-_(Optional)_ For direct-sold or mediated native ads, if there are additional assets, extra views for text or images can be included to the ViewBinder, as follows:
+4. _(Optional)_ For direct-sold or mediated native ads, if there are additional assets, extra views for text or images can be included to the ViewBinder, as follows:
 
 ```java
 ViewBinder viewBinder = new ViewBinder.Builder(R.layout.native_ad_layout)
@@ -62,7 +62,7 @@ ViewBinder viewBinder = new ViewBinder.Builder(R.layout.native_ad_layout)
 ------------
 
 
-Create a `MoPubStaticNativeAdRenderer` with the ViewBinder just created as the argument, and register it with the `MoPubNative` instance. The MoPubStaticNativeAdRenderer will be used to construct and render the ad view.
+5. Create a `MoPubStaticNativeAdRenderer` with the ViewBinder just created as the argument, and register it with the `MoPubNative` instance. The MoPubStaticNativeAdRenderer will be used to construct and render the ad view.
 
 ```java
 moPubNative.registerAdRenderer(new MoPubStaticNativeAdRenderer(viewBinder));
@@ -71,7 +71,7 @@ moPubNative.registerAdRenderer(new MoPubStaticNativeAdRenderer(viewBinder));
 ------------
 
 
-*(Optional)* To improve the relevance of ads that get shown in your app, you can choose to pass location and/or additional keyword data (see the [data passing guide]()) with the ad request.
+6. *(Optional)* To improve the relevance of ads that get shown in your app, you can choose to pass location and/or additional keyword data (see the [data passing guide]()) with the ad request.
 You can also specify exactly which assets you want, to help conserve bandwidth.
 
 ```java
@@ -99,7 +99,7 @@ _(Optional)_ Then, create a new `RequestParameters` object using the `Builder()`
 ------------
 
 
-Call `MoPubNative.makeRequest()` to request an ad from the server and download associated images asynchronously. 
+7. Call `MoPubNative.makeRequest()` to request an ad from the server and download associated images asynchronously. 
 ```java
 moPubNative.makeRequest();
 ```
@@ -112,7 +112,7 @@ moPubNative.makeRequest(mRequestParameters);
 ------------
 
 
-Upon success, the `MoPubNativeNetworkListener.onNativeLoad()` method will be called with an instance of `NativeAd`. Upon failure, the `MoPubNativeNetworkListener.onNativeFail()` method will be called with a corresponding error code object.
+8. Upon success, the `MoPubNativeNetworkListener.onNativeLoad()` method will be called with an instance of `NativeAd`. Upon failure, the `MoPubNativeNetworkListener.onNativeFail()` method will be called with a corresponding error code object.
 
 ```java
 moPubNativeNetworkListener = new MoPubNative.MoPubNativeNetworkListener() {
@@ -198,7 +198,7 @@ It will always return a MoPub native video creative.
 ------------
 
 
-Create an XML layout, specifying how video ads should be rendered. The XML layout must include a `MediaLayout` element as below.
+1. Create an XML layout, specifying how video ads should be rendered. The XML layout must include a `MediaLayout` element as below.
 ```java
 ...
 <com.mopub.nativeads.MediaLayout
@@ -216,7 +216,7 @@ As an example, [this]() layout contains one MediaLayout (for the video), two Tex
 ------------
 
 
-Create a `MediaViewBinder` object specifying the binding between your layout XML and the ad's content.
+2. Create a `MediaViewBinder` object specifying the binding between your layout XML and the ad's content.
 ```java
 mediaViewBinder = new MediaViewBinder.Builder(R.layout.native_video_layout)
                 .mediaLayoutId(R.id.native_ad_video_view)
@@ -231,7 +231,7 @@ mediaViewBinder = new MediaViewBinder.Builder(R.layout.native_video_layout)
 ------------
 
 
-Create a `MoPubVideoNativeAdRenderer` object and register it with the `MoPubNative` instance. **Note: The video renderer must be declared before the `MoPubStaticNativeAdRenderer`.**
+3. Create a `MoPubVideoNativeAdRenderer` object and register it with the `MoPubNative` instance. **Note: The video renderer must be declared before the `MoPubStaticNativeAdRenderer`.**
 ```java
 moPubNative.registerAdRenderer(new MoPubVideoNativeAdRenderer(mediaViewBinder));
 
@@ -241,7 +241,7 @@ moPubNative.registerAdRenderer(new MoPubStaticNativeAdRenderer(viewBinder));
 ------------
 
 
-The process for requesting video native ads is unchanged. See [Requesting Native Ads]() for further instructions setting up the static ad renderer and requesting native ads.
+4. The process for requesting video native ads is unchanged. See [Requesting Native Ads]() for further instructions setting up the static ad renderer and requesting native ads.
 
 ------------
 
