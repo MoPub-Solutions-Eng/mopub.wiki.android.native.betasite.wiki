@@ -148,8 +148,14 @@ moPubNativeEventListener = new NativeAd.MoPubNativeEventListener() {
         };
 ```
 # Rendering Native Ads
-In your `onNativeLoad` callback, call `AdapterHelper.getAdView()` to get a fully populated View containing the rendered ad content. When instantiating an `AdapterHelper` instance for single ads (without using the MoPubStreamAdPlacer), you can pass in any integers as arguments for the interval It takes the following parameters:
+In your `onNativeLoad` callback, call `AdapterHelper.getAdView()` to get a fully populated View containing the rendered ad content. **Note: The View returned by getAdView() has a click listener attached to it, and will automatically handle opening the ad's destination URL. It will also track impressions and clicks automatically.** 
 
+1. When instantiating an `AdapterHelper` instance for single ads (without using the MoPubStreamAdPlacer), you can pass in any integers as arguments for the interval. 
+```java
+adapterHelper = new AdapterHelper(this, 0, 3); // When standalone, any range will be fine.
+```
+
+2. Pass in the following parameters when calling getAdView():
 ```java
 @NonNull
 public View getAdView(@Nullable final View convertView,
@@ -168,7 +174,6 @@ public View getAdView(@Nullable final View convertView,
 - **ViewBinder viewBinder**: It's just a placeholder that is never used in this method. Should just pass in any non-null ViewBinder as below.
 
 
-
 ```java
  // Retrieve the pre-built ad view that AdapterHelper prepared for us.
 
@@ -183,7 +188,6 @@ public View getAdView(@Nullable final View convertView,
                 parentView.addView(v);
 ```
 
-**Note: The View returned by getAdView() has a click listener attached to it, and will automatically handle opening the ad's destination URL. It will also track impressions and clicks automatically.**
 
 # Native Video
 The process for inserting manual native video ads is similar. With the addition of native video, AdapterHelper was modified to use the renderers instead of the ViewBinder that is passed in. Right before declaring the `MoPubStaticNativeAdRenderer`, add the `MoPubVideoNativeAdRenderer` as outlined below.
