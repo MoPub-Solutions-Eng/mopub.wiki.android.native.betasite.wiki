@@ -148,14 +148,14 @@ moPubNativeEventListener = new NativeAd.MoPubNativeEventListener() {
         };
 ```
 # Rendering Native Ads
-In your `onNativeLoad` callback, call `AdapterHelper.getAdView()` to get a fully populated View containing the rendered ad content. **Note: The View returned by getAdView() has a click listener attached to it, and will automatically handle opening the ad's destination URL. It will also track impressions and clicks automatically.** 
+You have to use `AdapterHelper` to get a fully populated View containing the rendered ad content. **Note: The View returned by `AdapterHelper.getAdView()` has a click listener attached to it, and will automatically handle opening the ad's destination URL. It will also track impressions and clicks automatically.** 
 
-1. When instantiating an `AdapterHelper` instance for single ads (without using the MoPubStreamAdPlacer), you can pass in any integers as arguments for the interval. 
+1. When instantiating an `AdapterHelper` instance for single ads (without using the MoPubStreamAdPlacer), you can pass in any integers as arguments for the interval: 
 ```java
 adapterHelper = new AdapterHelper(this, 0, 3); // When standalone, any range will be fine.
 ```
 
-2. Pass in the following parameters when calling getAdView():
+2. In your `onNativeLoad` callback, call `AdapterHelper.getAdView()` with the following parameters:
 ```java
 @NonNull
 public View getAdView(@Nullable final View convertView,
