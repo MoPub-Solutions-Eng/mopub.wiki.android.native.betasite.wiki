@@ -59,7 +59,7 @@ nativeAd.setMoPubNativeEventListener(new NativeAd.MoPubNativeEventListener() {
     StaticNativeAd staticAdData = (StaticNativeAd) adData;
     }
 ```
-- `adData` will now have all the getters of the type-casted class, like `adData.getTitle()`. For a complete list of available getters, refer to this section in StaticNativeAd.java.
+- `adData` will now have all the getters of the type-casted class, like `adData.getTitle()`. For a complete list of available getters, refer to this section in [StaticNativeAd.java]().
 
 ------------
 
