@@ -41,17 +41,13 @@ moPubNative.makeRequest(requestParameters);
 - *(Optional)* To receive callbacks for impression and click tracking, in the `onNativeLoad()` callback, register the `MoPubNativeEventListener`, and override `onImpression()` and `onClick()`:
 ```java
 nativeAd.setMoPubNativeEventListener(new NativeAd.MoPubNativeEventListener() {
-
             @Override
             public void onImpression(View view) {
-                Log.d(TAG, "onImpression");
-                // Impress is recorded - do what is needed AFTER the ad is visibly shown here.
+...
             }
-
             @Override
             public void onClick(View view) {
-                Log.d(TAG, "onClick");
-                // Click tracking.
+...
             }
         });
 ```
