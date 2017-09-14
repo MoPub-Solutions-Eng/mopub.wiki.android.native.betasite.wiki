@@ -1,12 +1,94 @@
-The AdPlacer approach is the easiest way for publisher to integrate native ads in an in-feed layout in an app. With this integration, the SDK automatically handles ad caching, ad requests, ad expiring, and metrics tracking so you can focus on how, when, and where to display ads.
+The Ad Placer approach is the easiest way for publisher to integrate native ads in an in-feed layout in an app. With this integration, the SDK automatically handles ad caching, ad requests, ad expiring, and metrics tracking so you can focus on how, when, and where to display ads.
 
 The MoPub SDK provides a class, `MoPubAdAdapter`, that wraps your existing Adapter subclass to insert ads into a ListView, GridView, or other feed-based view that uses an implementation of Adapter (including CursorAdapter).
+
+Ad Placer integration takes three easy steps:
+
+1. Create an XML layout for your native ads
+2. Define where ads should be placed within your feed
+3. Create a `MoPubAdAdapter` to wrap your existing Adapter subclass and begin loading ads
+
+
 # Prerequisite
 Before integrating native ads, follow the steps in our [Android Getting Started Guide]() to create a MoPub account & integrate the MoPub SDK into your project.
 Additionally, check the [Best Practices]() for guidelines on how native ads should be displayed in your app.
 
 # Requesting and Rendering Native Ads
+### 1. Set up your Native Ad Layout
+Start by defining an XML layout for how an ad should look inside your app’s feed. This example layout contains two TextViews for a title and additional text, plus three ImageViews for an icon image, a main image, and a Privacy Information icon image. Choose the assets from the ad that will make it fit in most seamlessly in your app’s feed.
 
+Your native ad must display the privacy information icon. The MoPub SDK automatically handles tap events on the privacy information icon. The recommended size for this is 40 dp with a 10dp padding on all sides (so the icon display area is only 20dp by 20dp, but the click area is a bit larger). This icon links to an important privacy notice, and is required for you to use MoPub's native ads.
+
+Start by defining an XML layout for how an ad should look inside your app’s feed. This example layout contains two TextViews for a title and additional text, plus three ImageViews for an icon image, a main image, and a Privacy Information icon image. Choose the assets from the ad that will make it fit in most seamlessly in your app’s feed.
+
+For example: res/layout/native_ad_layout.xml
+```java
+<RelativeLayout ...>
+  <ImageView android:id="@+id/native_ad_main_image"
+    ... />
+  <ImageView android:id="@+id/native_ad_icon_image"
+    ... />
+  <TextView android:id="@+id/native_ad_title"
+    ... />
+  <TextView android:id="@+id/native_ad_text"
+    ... />
+  <ImageView android:id="@+id/native_ad_privacy_information_icon_image"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:padding="10dp"
+    ... />
+</RelativeLayout>
+```
+
+**IMPORTANT** You should set the background property on your `ImageViews` to **null** in order to handle PNG transparency gracefully:
+
+```java
+<ImageView
+ android:background="@null"
+ ... />
+ ```
+Next, create a `ViewBinder` object specifying the binding between your layout XML and the ad’s content.
+```java
+ViewBinder viewBinder = new ViewBinder.Builder(R.layout.native_ad_layout)
+    .mainImageId(R.id.native_ad_main_image)
+    .iconImageId(R.id.native_ad_icon_image)
+    .titleId(R.id.native_ad_title)
+    .textId(R.id.native_ad_text)
+    .privacyInformationIconImageId(R.id.native_ad_privacy_information_icon_image)
+    .build();
+```
+**Note:** If you’re displaying direct-sold native ads, you may have additional subviews for text or images available. Extra fields may be added using:
+
+```java
+new ViewBinder.Builder().addExtras(Map<String, Integer> resIds)
+```
+or
+```java
+new ViewBinder.Builder().addExtra(String key, int resId)
+```
+Example: Let's say that in the MoPub Web UI you've added the custom fields "sponsoredtext" and "sponsoredimage":
+```java
+"sponsoredtext" : "Sponsored",
+  "sponsoredimage" : "http://www.mopub.com/sponsored.jpg"
+```
+You would add these sponsored fields to your XML layout, then bind them to the view like this:
+```java
+ViewBinder viewBinder = new ViewBinder.Builder(R.layout.native_ad_layout)
+  .mainImageId(R.id.native_ad_main_image)
+  .iconImageId(R.id.native_ad_icon_image)
+  .titleId(R.id.native_ad_title)
+  .textId(R.id.native_ad_text)
+  .privacyInformationIconImageId(R.id.native_ad_privacy_information_icon_image)
+  // Your custom fields are bound with the addExtra() call.
+  .addExtra("sponsoredtext", R.id.sponsored_text)
+  .addExtra("sponsoredimage", R.id.sponsored_image)
+  .build();
+```
+**Note**: If you are adding an image to extras, the key must end with "image"
+The MoPubAdAdapter uses a class called MoPubStaticNativeAdRenderer to load ads within your feed. Create an instance with the ViewBinder:
+```java
+MoPubStaticNativeAdRenderer adRenderer = new MoPubStaticNativeAdRenderer(viewBinder);
+```
 ### 1. Place Ads in your Feed
 Next, you’ll need to define where in your feed you’d like ads to appear using the `MoPubNativeAdPositioning.MoPubServerPositioning` object. You can specify positions in the feed where you always want to display ads and set the interval at which ads should appear in the MoPub native ad unit settings page.
 Once you've updated your settings in the UI, set up the `MoPubNativeAdPositioning.MoPubServerPositioning object:`
