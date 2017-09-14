@@ -30,8 +30,7 @@ Finally, set your old view’s adapter to be the new MoPubAdAdapter instance:
 ```java
    myListView.setAdapter(mAdAdapter);
 ```
-
-
+---
 ### 3. Begin Loading Ads
 The `MoPubAdAdapter` is now ready to begin loading ads according to your specifications. To improve the relevance of the ads that get shown in your app, you can choose to pass up location or additional keyword data (see the [data passing guide]()). You can also specify exactly which assets you want, to help conserve bandwidth.
 ```java
@@ -105,6 +104,7 @@ public void onResume() {
     super.onResume();
 }
 ```
+---
 ### 4.  Destroy the MoPubAdAdapter
 The `MoPubAdAdapter` must be destroyed when its hosting Activity is destroyed. You should destroy the adapter in the life-cycle method that is the opposite of the method used to create the adapter. If you created the adapter in `Activity.onCreate()`, you should destroy it in `Activity.onDestroy()`. If you created the adapter in `Activity.onResume()`, you should destroy it in `Activity.onPause()`.
 Sample code:
@@ -116,8 +116,10 @@ protected void onDestroy() {
     super.onDestroy();
 }
 ```
+---
 **Important Note:** For information on using Native Ads outside of an Adapter or without using the `StreamAdPlacer`, see [Manual Integration of Native Ads]().
 
+---
 # Native Video
 
 # More Resources
