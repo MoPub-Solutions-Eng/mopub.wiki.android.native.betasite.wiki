@@ -89,7 +89,7 @@ The MoPubAdAdapter uses a class called MoPubStaticNativeAdRenderer to load ads w
 ```java
 MoPubStaticNativeAdRenderer adRenderer = new MoPubStaticNativeAdRenderer(viewBinder);
 ```
-### 1. Place Ads in your Feed
+### 2. Place Ads in your Feed
 Next, you’ll need to define where in your feed you’d like ads to appear using the `MoPubNativeAdPositioning.MoPubServerPositioning` object. You can specify positions in the feed where you always want to display ads and set the interval at which ads should appear in the MoPub native ad unit settings page.
 Once you've updated your settings in the UI, set up the `MoPubNativeAdPositioning.MoPubServerPositioning object:`
 ```java
@@ -97,7 +97,7 @@ MoPubNativeAdPositioning.MoPubServerPositioning adPositioning =
       MoPubNativeAdPositioning.serverPositioning();
 ```
 ---
-### 2. Create a MoPubAdAdapter
+### 3. Create a MoPubAdAdapter
 The `MoPubAdAdapter` class places the ads according to the rules set in the MoPub UI and also handles ad caching.
 Create an instance of `MoPubAdAdapter` using the current Context, your existing `Adapter` subclass, and the `MoPubNativeAdPositioning` object you created in the previous step. 
 ```java
@@ -113,7 +113,7 @@ Finally, set your old view’s adapter to be the new MoPubAdAdapter instance:
    myListView.setAdapter(mAdAdapter);
 ```
 ---
-### 3. Begin Loading Ads
+### 4. Begin Loading Ads
 The `MoPubAdAdapter` is now ready to begin loading ads according to your specifications. To improve the relevance of the ads that get shown in your app, you can choose to pass up location or additional keyword data (see the [data passing guide]()). You can also specify exactly which assets you want, to help conserve bandwidth.
 ```java
 final EnumSet<NativeAdAsset> desiredAssets = EnumSet.of(
@@ -187,7 +187,7 @@ public void onResume() {
 }
 ```
 ---
-### 4.  Destroy the MoPubAdAdapter
+### 5.  Destroy the MoPubAdAdapter
 The `MoPubAdAdapter` must be destroyed when its hosting Activity is destroyed. You should destroy the adapter in the life-cycle method that is the opposite of the method used to create the adapter. If you created the adapter in `Activity.onCreate()`, you should destroy it in `Activity.onDestroy()`. If you created the adapter in `Activity.onResume()`, you should destroy it in `Activity.onPause()`.
 Sample code:
 
