@@ -11,7 +11,9 @@ Ad Placer integration takes three easy steps:
 
 1. Create an XML layout for your native ads
 2. Define where ads should be placed within your feed
-3. Create a `MoPubAdAdapter` to wrap your existing Adapter subclass and begin loading ads
+3. Create a `MoPubAdAdapter` to wrap your existing Adapter subclass
+4. Pass in required and optional parameters to Load ads
+5. Destroy the `MoPubAdAdapter` in activity life cycle
 
 ### 1. Set up your Native Ad Layout
 Start by defining an XML layout for how an ad should look inside your app’s feed. This example layout contains two TextViews for a title and additional text, plus three ImageViews for an icon image, a main image, and a Privacy Information icon image. Choose the assets from the ad that will make it fit in most seamlessly in your app’s feed.
