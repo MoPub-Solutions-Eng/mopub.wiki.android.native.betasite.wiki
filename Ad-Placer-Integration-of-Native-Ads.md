@@ -7,7 +7,7 @@ Before integrating native ads, follow the steps in our [Android Getting Started 
 Additionally, check the [Best Practices]() for guidelines on how native ads should be displayed in your app.
 
 # Requesting and Rendering Native Ads
-Ad Placer integration takes three easy steps:
+Ad Placer integration takes five easy steps:
 
 1. Create an XML layout for your native ads
 2. Define where ads should be placed within your feed
