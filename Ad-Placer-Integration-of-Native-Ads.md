@@ -220,7 +220,9 @@ This guide assumes that you've already integrated Native Ads into your app. If y
 
 Read the best practices [article]() for guidelines on how native ads can be displayed in your app.
 
-## 1. Create a layout for Native Video Ads.
+## Additional Steps for Native Video Ads
+
+### 1. Create a layout for Native Video Ads.
 
   For example:  
   **res/layout/native_ad_layout.xml**
@@ -247,9 +249,9 @@ Read the best practices [article]() for guidelines on how native ads can be disp
 We strongly recommend setting your MediaLayout to a fixed width & height based on device size and resolution. The MediaLayout
 should be designed with a 16:9 aspect ratio.
 
-## 2. Add Support for Video Rendering to your Apps
+### 2. Add Support for Video Rendering to your Apps
 
-### Create an ViewBinder for your video layout.
+#### Create an ViewBinder for your video layout.
 
   ``` java
   MediaViewBinder videoAdBinder = new MediaViewBinder.Builder()
@@ -261,7 +263,7 @@ should be designed with a 16:9 aspect ratio.
     .build();
   ```
 
-### Add the view binder to your Adapter or StreamAdPlacer
+#### Add the view binder to your Adapter or StreamAdPlacer
   ``` java
   ViewBinder staticAdBinder = new ViewBinder.Builder()
     .mainImageId(R.id.native_ad_main_image)
@@ -281,7 +283,7 @@ should be designed with a 16:9 aspect ratio.
   myListView.setAdapter(myAdAdapter);
   ```
 
-## 3. Enable Video Ads in the Web UI.
+### 3. Enable Video Ads in the Web UI.
 
 Open your ad unit in the MoPub Web UI and select "Edit Ad Unit" in the top-right corner.
 
