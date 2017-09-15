@@ -16,11 +16,9 @@ Ad Placer integration takes five easy steps:
 5. Destroy the `MoPubAdAdapter` in activity life cycle
 
 ### 1. Set up your Native Ad Layout
-Start by defining an XML layout for how an ad should look inside your app’s feed. This example layout contains two TextViews for a title and additional text, plus three ImageViews for an icon image, a main image, and a Privacy Information icon image. Choose the assets from the ad that will make it fit in most seamlessly in your app’s feed.
+Start by defining an XML layout for how an ad should look inside your app’s feed. This example layout contains two `TextViews` for a title and additional text, plus three `ImageViews` for an icon image, a main image, and a Privacy Information icon image. Choose the assets from the ad that will make it fit in most seamlessly in your app’s feed.
 
 Your native ad must display the privacy information icon. The MoPub SDK automatically handles tap events on the privacy information icon. The recommended size for this is 40 dp with a 10dp padding on all sides (so the icon display area is only 20dp by 20dp, but the click area is a bit larger). This icon links to an important privacy notice, and is required for you to use MoPub's native ads.
-
-Start by defining an XML layout for how an ad should look inside your app’s feed. This example layout contains two TextViews for a title and additional text, plus three ImageViews for an icon image, a main image, and a Privacy Information icon image. Choose the assets from the ad that will make it fit in most seamlessly in your app’s feed.
 
 For example: res/layout/native_ad_layout.xml
 ```java
@@ -41,7 +39,7 @@ For example: res/layout/native_ad_layout.xml
 </RelativeLayout>
 ```
 
-**IMPORTANT** You should set the background property on your `ImageViews` to **null** in order to handle PNG transparency gracefully:
+**IMPORTANT** You should set the background property on your `ImageViews` to **null** in order to handle PNG transparency gracefully, e.g.
 
 ```java
 <ImageView
@@ -90,6 +88,7 @@ The MoPubAdAdapter uses a class called MoPubStaticNativeAdRenderer to load ads w
 ```java
 MoPubStaticNativeAdRenderer adRenderer = new MoPubStaticNativeAdRenderer(viewBinder);
 ```
+---
 ### 2. Place Ads in your Feed
 Next, you’ll need to define where in your feed you’d like ads to appear using the `MoPubNativeAdPositioning.MoPubServerPositioning` object. You can specify positions in the feed where you always want to display ads and set the interval at which ads should appear in the MoPub native ad unit settings page.
 Once you've updated your settings in the UI, set up the `MoPubNativeAdPositioning.MoPubServerPositioning object:`
