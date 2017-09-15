@@ -1,19 +1,18 @@
 The Ad Placer approach is the easiest way for publisher to integrate native ads in an in-feed layout in an app. With this integration, the SDK automatically handles ad caching, ad requests, ad expiring, and metrics tracking so you can focus on how, when, and where to display ads.
 
-The MoPub SDK provides a class, `MoPubAdAdapter`, that wraps your existing Adapter subclass to insert ads into a ListView, GridView, or other feed-based view that uses an implementation of Adapter (including CursorAdapter).
-
-Ad Placer integration takes three easy steps:
-
-1. Create an XML layout for your native ads
-2. Define where ads should be placed within your feed
-3. Create a `MoPubAdAdapter` to wrap your existing Adapter subclass and begin loading ads
-
+The MoPub SDK provides a class, `MoPubAdAdapter`, that wraps your existing Adapter subclass to insert ads into a ListView, GridView, or other feed-based view that uses an implementation of Adapter (including `CursorAdapter`).
 
 # Prerequisite
 Before integrating native ads, follow the steps in our [Android Getting Started Guide]() to create a MoPub account & integrate the MoPub SDK into your project.
 Additionally, check the [Best Practices]() for guidelines on how native ads should be displayed in your app.
 
 # Requesting and Rendering Native Ads
+Ad Placer integration takes three easy steps:
+
+1. Create an XML layout for your native ads
+2. Define where ads should be placed within your feed
+3. Create a `MoPubAdAdapter` to wrap your existing Adapter subclass and begin loading ads
+
 ### 1. Set up your Native Ad Layout
 Start by defining an XML layout for how an ad should look inside your app’s feed. This example layout contains two TextViews for a title and additional text, plus three ImageViews for an icon image, a main image, and a Privacy Information icon image. Choose the assets from the ad that will make it fit in most seamlessly in your app’s feed.
 
