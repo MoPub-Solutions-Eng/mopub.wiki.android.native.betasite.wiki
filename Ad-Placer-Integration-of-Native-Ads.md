@@ -2,11 +2,11 @@ The Ad Placer approach is the easiest way for publisher to integrate native ads 
 
 The MoPub SDK provides a class, `MoPubAdAdapter`, that wraps your existing Adapter subclass to insert ads into a ListView, GridView, or other feed-based view that uses an implementation of Adapter (including `CursorAdapter`).
 
-# Prerequisite
+## Prerequisite
 Before integrating native ads, follow the steps in our [Android Getting Started Guide]() to create a MoPub account & integrate the MoPub SDK into your project.
 Additionally, check the [Best Practices]() for guidelines on how native ads should be displayed in your app.
 
-# Requesting and Rendering Native Ads
+## Requesting and Rendering Native Ads
 Ad Placer integration takes five easy steps:
 
 1. Create an XML layout for your native ads
@@ -202,7 +202,90 @@ protected void onDestroy() {
 **Important Note:** For information on using Native Ads outside of an Adapter or without using the `StreamAdPlacer`, see [Manual Integration of Native Ads]().
 
 ---
+
 # Native Video
+Native video is currently in private beta. For more information about using MoPub for native video ads, please contact your account team or sales@mopub.com to learn more.
+
+Integrating MoPub Native Video ads into your app is as easy as integrating standard "static" native ads.
+
+To add Native Video ads to an existing app with Native Ads you'll need to:
+
+1. Create a XML layout for your video ads.
+2. Create and add a video ad renderer to your app.
+3. Enable video ads on your ad unit in the MoPub Web UI.
+
+## Prerequisites 
+
+This guide assumes that you've already integrated Native Ads into your app. If you haven't, first follow the [Native Ads Integration Guide]() 
+
+Read the best practices [article]() for guidelines on how native ads can be displayed in your app.
+
+## 1. Create a layout for Native Video Ads.
+
+  For example:  
+  **res/layout/native_ad_layout.xml**
+  
+  ``` xml
+  <RelativeLayout ...>    
+    <com.mopub.nativeads.MediaLayout android:id="@+id/native_ad_media_layout"
+      ... />  
+    <ImageView android:id="@+id/native_ad_icon_image"  
+      ... />  
+    <TextView android:id="@+id/native_ad_title"  
+      ... />  
+    <TextView android:id="@+id/native_ad_text"  
+      ... />
+    <ImageView android:id="@+id/native_ad_daa_icon_image"
+      android:layout_width="40dp"
+      android:layout_height="40dp"
+      android:padding="10dp"
+      ... />
+  </RelativeLayout>
+  ```
+
+`MediaLayout` is a custom `View` provided by MoPub that handles displaying video. You are required to use it for Native Video Ads.
+We strongly recommend setting your MediaLayout to a fixed width & height based on device size and resolution. The MediaLayout
+should be designed with a 16:9 aspect ratio.
+
+## 2. Add Support for Video Rendering to your Apps
+
+### Create an ViewBinder for your video layout.
+
+  ``` java
+  MediaViewBinder videoAdBinder = new MediaViewBinder.Builder()
+    .mediaLayoutId(R.id.video_ad_media_layout)
+    .iconImageId(R.id.video_ad_icon_image)
+    .titleId(R.id.video_ad_title)
+    .textId(R.id.video_ad_text)
+    .daaIconImageId(R.id.video_ad_daa_icon_image)
+    .build();
+  ```
+
+### Add the view binder to your Adapter or StreamAdPlacer
+  ``` java
+  ViewBinder staticAdBinder = new ViewBinder.Builder()
+    .mainImageId(R.id.native_ad_main_image)
+    .iconImageId(R.id.native_ad_icon_image)
+    .titleId(R.id.native_ad_title)
+    .textId(R.id.native_ad_text)
+    .daaIconImageId(R.id.native_ad_daa_icon_image)
+    .build();
+
+  MoPubAdAdapter myAdAdapter = new MoPubAdAdapter(context, myContentAdapter, new MoPubServerPositioning());
+  
+  // You should still register a renderer for static native ads as well.
+  myAdAdapter.registerAdRenderer(new MoPubStaticNativeAdRenderer(staticAdBinder));
+  myAdAdapter.registerAdRenderer(new MoPubVideoNativeAdRenderer(videoAdBinder));
+
+
+  myListView.setAdapter(myAdAdapter);
+  ```
+
+## 3. Enable Video Ads in the Web UI.
+
+Open your ad unit in the MoPub Web UI and select "Edit Ad Unit" in the top-right corner.
+
+In the form that appears, check the box labeled "Allow video ads for this ad unit."
 
 # More Resources
 - Android Getting Started Guide
