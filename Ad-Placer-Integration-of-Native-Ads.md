@@ -90,12 +90,32 @@ MoPubStaticNativeAdRenderer adRenderer = new MoPubStaticNativeAdRenderer(viewBin
 ```
 ---
 ### 2. Place Ads in your Feed
-Next, you’ll need to define where in your feed you’d like ads to appear using the `MoPubNativeAdPositioning.MoPubServerPositioning` object. You can specify positions in the feed where you always want to display ads and set the interval at which ads should appear in the MoPub native ad unit settings page.
-Once you've updated your settings in the UI, set up the `MoPubNativeAdPositioning.MoPubServerPositioning object:`
+
+Next, you’ll need to define where in your feed you’d like ads to appear using the  MoPubNativeAdPositioning class. It provides sever-side and client-side positioning approaches:
+
+#### Server-side Positioning
+ You can specify positions in the feed where you always want to display ads and set the interval at which ads should appear in the MoPub native ad unit settings page. Once you've updated your settings in the UI, set up the `MoPubNativeAdPositioning.MoPubServerPositioning` object:
 ```java
 MoPubNativeAdPositioning.MoPubServerPositioning adPositioning =
       MoPubNativeAdPositioning.serverPositioning();
 ```
+#### Client-side Positioning
+We strongly recommend using server side positioning. However, the SDK does support setting positioning directly in the client. To set up client positioning:
+1. Create an `MoPubClientPositioning` object
+```java
+MoPubClientPositioning positioning = MoPubNativeAdPositioning.clientPositioning();
+```
+2. If you want ads to appear at certain fixed positions within your feed, use `addFixedPosition`
+```java
+positioning.addFixedPosition(1);
+positioning.addFixedPosition(3);
+positioning.addFixedPosition(7);
+```
+3. Use `enableRepeatingPositions` to instruct SDK insert ads at the specified interval as more items are loaded into your feed
+```java
+positioning.enableRepeatingPositions(5);
+```
+
 ---
 ### 3. Create a MoPubAdAdapter
 The `MoPubAdAdapter` class places the ads according to the rules set in the MoPub UI and also handles ad caching.
