@@ -22,7 +22,7 @@ It will always return a static MoPub native creative.
 2. Create an XML layout, specifying how ad assets should be organized. As an example, [this]() layout contains  a standard hierarchy of our ad assets It will be used when we create our `ViewBinder` in the next step.
 
 
-![](https://user-images.githubusercontent.com/6625982/29527422-6f466770-86cb-11e7-9934-1e982c2a3b95.png)
+![](https://blog.twitter.com/content/dam/blog-twitter/archive/monetize_your_appwithmopubnativeads98.thumb.1280.1280.png)
 
 
 ------------
