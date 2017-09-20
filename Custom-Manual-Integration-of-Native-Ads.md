@@ -11,7 +11,7 @@ Additionally, check the [Best Practices]() for guidelines on how native ads shou
 ```java
 MoPubNative moPubNative = new MoPubNative(context, adUnitID, moPubNativeNetworkListener);
 ```
-2. Create a MoPubStaticNativeAdRenderer and register it with the MoPubNative instance with a dummy ViewBinder.
+2. Create a `MoPubStaticNativeAdRenderer` and register it with the `MoPubNative` instance with a dummy `ViewBinder`.
 
 ```java
 ViewBinder viewBinder = new ViewBinder.Builder(0).build();
@@ -28,7 +28,7 @@ To test your implementation, use the following test ad unit ID:
 It will always return a static MoPub native creative.
 
 ------------
-3. Call `MoPubNative.makeRequest()`, which will request an ad from the server and download associated resources asynchronously. You may optionally pass in a RequestParameters object to specify targeting information, including keywords and location.
+3. Call `MoPubNative.makeRequest()`, which will request an ad from the server and download associated resources asynchronously. You may optionally pass in a `RequestParameters` object to specify targeting information, including keywords and location.
 
 ```java
 RequestParameters requestParameters = new RequestParameters.Builder().keywords("gender: " + mediationAdRequest.getGender() + ", age:" + mediationAdRequest.getBirthday())       .location(mediationAdRequest.getLocation()).build();
@@ -36,7 +36,7 @@ RequestParameters requestParameters = new RequestParameters.Builder().keywords("
 moPubNative.makeRequest(requestParameters);
 ```
 ------------
-4. Upon success, the `MoPubNativeNetworkListener.onNativeLoad()` method will be called with an instance of NativeAd. In this method, retrieve the ad assets like below: 
+4. Upon success, the `MoPubNativeNetworkListener.onNativeLoad()` method will be called with an instance of `NativeAd`. In this method, retrieve the ad assets like below: 
  - Retrieve your NativeAd object in step 6 of the [manual integration tutorial]() (i.e. in the success callback of `MoPubNativeNetworkListener.onNativeLoad()`). 
 - *(Optional)* To receive callbacks for impression and click tracking, in the `onNativeLoad()` callback, register the `MoPubNativeEventListener`, and override `onImpression()` and `onClick()`:
 ```java
@@ -101,6 +101,7 @@ privacyInformationIconImageView.setOnClickListener(new View.OnClickListener() {
 
 ```
 **Important:** To refresh or render a new ad into the same view, make sure to call `StaticNativeAd.clear()` on your ad view before attaching the new view. This will clear the state associated with the view. Then, call `StaticNativeAd.prepare()` for impression and click registration.
+
 
 
 # Native Video
