@@ -118,6 +118,8 @@ positioning.enableRepeatingPositions(5);
 
 ---
 ### 3. Create a MoPubAdAdapter
+This step is for ad placed in ListView or GridView. For RecyclerView, please refer to [Create a MoPubRecyclerAdapter](https://github.com/mopub/mopub-android-sdk/wiki/Native-Ads-with-Recycler-View) instead. 
+
 The `MoPubAdAdapter` class places the ads according to the rules set in the MoPub UI and also handles ad caching.
 Create an instance of `MoPubAdAdapter` using the current Context, your existing `Adapter` subclass, and the `MoPubNativeAdPositioning` object you created in the previous step. 
 ```java
