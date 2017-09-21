@@ -111,7 +111,7 @@ positioning.addFixedPosition(1);
 positioning.addFixedPosition(3);
 positioning.addFixedPosition(7);
 ```
-3. Use `enableRepeatingPositions` to instruct SDK insert ads at the specified interval as more items are loaded into your feed
+3. Use `enableRepeatingPositions` to instruct adapter insert ads at the specified interval as more items are loaded into your feed
 ```java
 positioning.enableRepeatingPositions(5);
 ```
