@@ -26,7 +26,9 @@ The first step to determine which integration type to start with is understandin
 
 To place native ad in continuous content feed, we strongly recommend to use Ad Placer integration, having the SDK handle everything for you. As mentioned in previous section, the SDK provides pre-built adapters to facilitating placing ad in List, Recycler or Grid view, or you can build own adapter to place in your custom stream.  
 
-For specific case, like outlined in the next section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.     
+For specific case, like outlined in the next section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.   
+
+INSERT IMAGE  
 
 ## Single Ad View 
 
@@ -34,6 +36,7 @@ For specific case, like outlined in the next section, you might consider to use 
 
 To place native ad in a single ad slot, like what normally 300x250 banner ad is placed, we recommend to use Manual integration.      
 
+INSERT IMAGE
   
 # Choose the Integration Type Based on Ad Requests Mechanism 
 The second step to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
@@ -51,6 +54,8 @@ For publishers who are performance-minded, and have robust apps, may want to to 
 
 An AsyncTask can be its own class, or can be bundled within an Activity. It has three stages, of which the second stage performs work away from the main thread. This time away from the main thread can be used for intensive tasks. As illustrated below, publishers just need to surface back to the main thread when then instantiate their MoPubNative object. To request subsequent ads, sequentially rerun the AsyncTask. In this case, the ideal approach will be using Manual or Custom Manual integrations. 
 
+INSERT IMAGE
+
 [Sample Code]()
 
 ## Request ad in extended Application Class
@@ -58,6 +63,8 @@ An AsyncTask can be its own class, or can be bundled within an Activity. It has 
 
 For publishers who want to to request ads in another activity or outside an activity, may have to leverage a global ad loader class, which is accessible from everywhere inside the app. 
 Code inside the Application class is the first to run on app launches, and can run outside an Activity via a global Context. In this sample, the ad is only requested once per app launch. To request another ad, terminate the app and relaunch it. In this case, the ideal approach will be using Manual or Custom Manual integrations.
+
+    INSERT IMAGE
 
 [Sample Code]()
 
