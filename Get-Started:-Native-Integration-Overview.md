@@ -11,7 +11,7 @@ The Manual approach is suitable for where the native ad placement is a single vi
 
 [Sample Code]()
 
-##Custom Manual Integration 
+## Custom Manual Integration 
 The Custom Manual approach gives publishers the ability to extract ad assets and render them manually. This approach provides an additional degree of customization but also complexity, useful for use cases where more control over ad assets or ad view is needed. Same as Manual approach, with this integration, publishers have to manually handle ad requests, ad expiring and cases where there is no fill. 
 Please do note as this is a customized approach, MoPub may not able to render fully technical support.
 
@@ -35,7 +35,7 @@ For specific case, like outlined in the next section, you might consider to use 
 To place native ad in a single ad slot, like what normally 300x250 banner ad is placed, we recommend to use Manual integration.      
 
   
-# Choose the right integration type according ad request 
+# Choose the right integration type based on ad requests behaviour 
 The second step to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
 
 ## Request ad in current Activity
