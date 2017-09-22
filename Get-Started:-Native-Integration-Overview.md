@@ -17,10 +17,10 @@ Please do note as this is a customized approach, MoPub may not able to render fu
 
 [Sample Code]()
 
-# Choose the right integration type by Ad Placement
+# Choose the Integration Type based on Ad Placement
 The first step to determine which integration type to start with is understanding how you would like to place the native ad in the app. 
 
-## In-Feed ad view 
+## In-Feed Ad View 
 
 *Integration type consideration: Ad Placer > Manual > Custom Manual*
 
@@ -28,14 +28,14 @@ To place native ad in continuous content feed, we strongly recommend to use Ad P
 
 For specific case, like outlined in the next section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.     
 
-## Single ad view 
+## Single Ad View 
 
 *Integration type consideration: Manual > Custom Manual*
 
 To place native ad in a single ad slot, like what normally 300x250 banner ad is placed, we recommend to use Manual integration.      
 
   
-# Choose the right integration type based on ad requests behaviour 
+# Choose the Integration Type Based on Ad Requests Mechanism 
 The second step to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
 
 ## Request ad in current Activity
