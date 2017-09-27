@@ -1,0 +1,1 @@
+Please refer to the official wiki: https://github.com/mopub/mopub-android-sdk/wiki/Integrating-Native-Third-Party-Ad-Networks
