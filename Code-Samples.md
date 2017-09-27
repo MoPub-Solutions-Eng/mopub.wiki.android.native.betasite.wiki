@@ -1,0 +1,1 @@
+Please refer to official github https://github.com/mopub/mopub-android-sdk
