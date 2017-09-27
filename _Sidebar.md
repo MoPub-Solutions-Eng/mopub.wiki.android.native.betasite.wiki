@@ -13,5 +13,5 @@
   * [Mediate MoPub Demand through Google AdMob](https://www.mopub.com/resources/docs/mediating-mopub-through-google/)
   * [Custom Event Get Started](https://github.com/mopub/mopub-android-sdk/wiki/Custom-Events)
     * [Create Custom Event for Native Ad](https://github.com/mopub/mopub-android-sdk/wiki/Native-Custom-Event-Development)
-* [Code Samples]()
-* [FAQ]()
+* [Code Samples](https://github.com/MoPub-Solutions-Eng/mopubwiki.beta/wiki/Code-Samples)
+* [FAQ](https://github.com/MoPub-Solutions-Eng/mopubwiki.beta/wiki/FAQ)
