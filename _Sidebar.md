@@ -1,7 +1,7 @@
 * [Android SDK Get Started](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Android-SDK-Get-Started)
 * [Native Ad Get Started](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Native-Ad-Get-Started)
   * [Best Practices](https://www.mopub.com/resources/docs/ad-formats-best-practices/native-ads-best-practices/)
-  * [Integrations Types Overview](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Native-Ad-Integration-Types-Overview)
+  * [Integrations Types Overview(Draft)](https://github.com/MoPub-Solutions-Eng/mopub.wiki.native.betasite/wiki/Native-Ad-Integration-Types-Overview-(Draft))
   * [Ad Placer Integration](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Ad-Placer-Integration-of-Native-Ads)
   * [Manual Integration](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Manual-Integration-of-Native-Ads)
   * [Custom Manual Integration](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Custom-Manual-Integration-of-Native-Ads)
