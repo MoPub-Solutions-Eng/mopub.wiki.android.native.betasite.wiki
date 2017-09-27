@@ -1,0 +1,1 @@
+Please refer to MoPub site for searching more informations: https://www.mopub.com/resources/docs
