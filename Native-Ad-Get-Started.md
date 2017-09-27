@@ -1,6 +1,4 @@
-This document outlines the high level requirements for native ads integration.
-
-Native ads let you easily monetize your app in a way that’s consistent with its existing design. The MoPub SDK gives you access to an ad’s individual assets so you can design the ad layout to be consistent with the look and feel of your app. The SDK automatically handles image caching and metrics tracking so you can focus on how, when, and where to display ads. To start integrate MoPub native ad, we suggest to follow the steps:
+This document outlines the high level steps for native ads integration:
 
 * **Step 1.** Read the [Best Practices](http://www.mopub.com/resources/docs/ad-formats-best-practices/native-ads-best-practices) for guidelines on how native ads can be displayed in your app.
 * **Step 2.** Read the [Integration Types Overview](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Native-Ad-Integration-Types-Overview-(Draft)) to choose the suitable approach for your app. 
