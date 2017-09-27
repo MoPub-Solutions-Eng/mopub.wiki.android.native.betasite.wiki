@@ -1,4 +1,4 @@
-Welcome to the wiki for MoPub Native Ad Integration for Android! Some content is still under construction. Please feel free to provide feedback to us for making better contents.
+Welcome to the wiki for MoPub Native Ad Integration for Android! Some pages are still under construction. Please feel free to provide feedback to us for making better contents.
 * [Android SDK Get Started](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Android-SDK-Get-Started)
 * [Native Ad Get Started](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Native-Ad-Get-Started)
   * [Best Practices](https://www.mopub.com/resources/docs/ad-formats-best-practices/native-ads-best-practices/)
