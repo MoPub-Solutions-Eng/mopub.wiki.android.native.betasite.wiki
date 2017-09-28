@@ -190,13 +190,9 @@ public View getAdView(@Nullable final View convertView,
 
 
 # Native Video
+Given Native Video is still in closed beta, please reach out to your AM if you are interested in enrolling it. 
 
-# Prerequisite
-1. Given Native Video is still in closed beta, please reach out to your AM if you are interested in enrolling it. 
-2. Before integrating native video ads, you should already complete the native static ad integration above. 
-
-# Additional Steps 
-The process for inserting manual native video ads is similar. With the addition of native video, AdapterHelper was modified to use the renderers instead of the ViewBinder that is passed in. Right before declaring the `MoPubStaticNativeAdRenderer`, add the `MoPubVideoNativeAdRenderer` as outlined below.
+The process for inserting manual native video ads is similar, you should have completed the native static ad integration above before starting this. With the addition of native video, AdapterHelper was modified to use the renderers instead of the ViewBinder that is passed in. Right before declaring the `MoPubStaticNativeAdRenderer`, add the `MoPubVideoNativeAdRenderer` as outlined below.
 
 ```
 <Elaborate on how video failures triggers main image to load>
