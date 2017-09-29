@@ -190,7 +190,7 @@ public View getAdView(@Nullable final View convertView,
 
 
 # Native Video
-Given Native Video is still in closed beta, please reach out to your AM if you are interested in enrolling it. 
+Native video is currently in private beta. For more information about using MoPub for native video ads, please contact your account team or sales@mopub.com to learn more. 
 
 The process for inserting manual native video ads is similar, you should have completed the native static ad integration above before starting this. With the addition of native video, AdapterHelper was modified to use the renderers instead of the ViewBinder that is passed in. Right before declaring the `MoPubStaticNativeAdRenderer`, add the `MoPubVideoNativeAdRenderer` as outlined below.
 
