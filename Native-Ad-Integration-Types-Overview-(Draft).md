@@ -20,7 +20,7 @@ Please do note as this is a customized approach, MoPub may not able to render fu
 # Choose the Integration Type for Your Native Ad 
 
 To help you determine the integrations type for your native ad, we provide the following chart illustrating the use cases and corresponded approaches: 
- ![enter image description here](https://user-images.githubusercontent.com/6625982/31266000-4fc6ba88-aaa4-11e7-8c91-b09b340c4b65.png)
+ ![enter image description here](https://user-images.githubusercontent.com/6625982/31266512-adba1412-aaa6-11e7-9cd3-b80d3ec98bac.png)
 which outlined two aspects for you to consider - your ideal ad placement and ad request mechanism.
 
 ## Based on Ad Placement
