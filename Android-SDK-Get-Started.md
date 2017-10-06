@@ -28,9 +28,9 @@ We strongly recommend compiling your app against the Google Play Services Librar
 ## Step1. Download the MoPub Android SDK
 The MoPub SDK is available via:
 
- - [jCenter AAR (Recommended)]() 
- - [Zipped source]() 
- - [Cloned GitHub repository]()
+ - [jCenter AAR (Recommended)](#jcenter-aar-recommended) 
+ - [Zipped source](#zipped-source) 
+ - [Cloned GitHub repository](#cloned-github-repository)
 
 ### **jCenter AAR (Recommended)**
 The MoPub SDK is available as an AAR via jCenter. To add the mopub-sdk dependency, open your project's `build.gradle` and update the `repositories` and `dependencies` blocks as follows:
