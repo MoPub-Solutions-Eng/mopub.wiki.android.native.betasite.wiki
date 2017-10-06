@@ -105,7 +105,7 @@ Note: this includes everything you need to serve MoPub ads.  No third party ad n
 
 ### **Cloned GitHub repository**
     
-Alternatively, you can obtain the MoPub SDK source by cloning the git repository:
+Alternatively, you can obtain the SDK source by cloning from [MoPub Github repository](https://github.com/mopub/mopub-android-sdk):
     
 `git clone git://github.com/mopub/mopub-android-sdk.git`
 
