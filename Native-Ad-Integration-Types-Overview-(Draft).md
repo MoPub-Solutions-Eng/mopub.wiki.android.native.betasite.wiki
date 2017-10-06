@@ -17,10 +17,16 @@ Please do note as this is a customized approach, MoPub may not able to render fu
 
 [Sample Code](https://github.com/MoPub-Solutions-Eng/custom-manual-native)
 
-# Choose the Integration Type based on Ad Placement
+# Choose the Integration Type for Your Native Ad 
+
+To help you determine the integrations type for your native ad, we provide the following chart illustrating the use cases and corresponded approaches: 
+ ![enter image description here](https://user-images.githubusercontent.com/6625982/31266000-4fc6ba88-aaa4-11e7-8c91-b09b340c4b65.png)
+which outlined two aspects for you to consider - your ideal ad placement and ad request mechanism.
+
+## Based on Ad Placement
 The first step to determine which integration type to start with is understanding how you would like to place the native ad in the app. 
 
-## In-Feed Ad View 
+### In-Feed Ad View 
 
 *Integration type consideration: Ad Placer > Manual > Custom Manual*
 
@@ -30,24 +36,24 @@ For specific case, like outlined in the next section, you might consider to use 
 
 INSERT IMAGE  
 
-## Single Ad View 
+### Single Ad View 
 
 *Integration type consideration: Manual > Custom Manual*
 
 To place native ad in a single ad slot, like what normally 300x250 banner ad is placed, we recommend to use Manual integration.      
 
 INSERT IMAGE
-  
-# Choose the Integration Type Based on Ad Requests Mechanism 
+
+## Based on Ad Requests Mechanism 
 The second step to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
 
-## Request ad in current Activity
+### Request ad in current Activity
 *Integration type consideration: Ad Placer > Manual > Custom Manual* 
 
 In a simple case where publisher just want to request and render ad in the same activity present in view, either integrations types can be leveraged here. 
 
 
-## Request ad in AsyncTask
+### Request ad in AsyncTask
 *Integration type consideration: Manual > Custom Manual*
 
 For publishers who are performance-minded, and have robust apps, may want to to request ads asynchronously in AyncTask and not slow down performance. 
@@ -58,7 +64,7 @@ INSERT IMAGE
 
 [Sample Code](https://github.com/MoPub-Solutions-Eng/manual-native-asynctask)
 
-## Request ad in extended Application Class
+### Request ad in extended Application Class
 *Integration type consideration: Manual > Custom Manual*
 
 For publishers who want to to request ads in another activity or outside an activity, may have to leverage a global ad loader class, which is accessible from everywhere inside the app. 
