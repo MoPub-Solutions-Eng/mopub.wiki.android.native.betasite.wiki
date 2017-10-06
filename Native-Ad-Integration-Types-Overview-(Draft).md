@@ -48,7 +48,7 @@ To place native ad in a single ad slot, like what normally 300x250 banner ad is 
 The second aspect to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
 
 ### a) Request ad in current Activity
-*Integration type consideration: Ad Placer > Manual > Custom Manual* 
+> *Integration type consideration: Ad Placer > Manual > Custom Manual* 
 
 In a simple case where publisher just want to request and render ad in the same activity present in view, either integrations types can be leveraged here. 
 
