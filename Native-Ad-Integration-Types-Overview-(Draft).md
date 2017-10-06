@@ -4,18 +4,18 @@ MoPub mainly provides three types of integration methods for native ads, each of
 ## Ad Placer Integration
 The Ad Placer approach facilitates loading native ads and placing them into a content stream in an app (in-feed layout). The SDK provides classes: MoPubAdAdapter, MoPubRecyclerAdapter that wraps your existing Adapter subclass to insert ads into a ListView, GridView, RecyclerView.  For situations where the MoPub ad adapter doesn’t work in your view or if you wish to avoid wrapping your original adapter, you can use MoPubStreamAdPlacer directly instead.
 
-[Sample Code]()
+[Sample Code](https://github.com/mopub/mopub-android-sdk/tree/master/mopub-sample/src/main/java/com/mopub/simpleadsdemo)
  
 ## Manual Integration
 The Manual approach is suitable for where the native ad placement is a single view, or in a content stream but when specific flexibility cannot be fulfilled by using the Ad Placer approach. With this integration, you may use MoPubNative class to request and load ads. SDK provides AdapterHelper to get a pre-populated view containing the rendered ad content and required tracking events, which allows you to easily add the ad view into your parent view. However, publishers have to manually handle ad requests, ad expiring and cases where there is no fill. 
 
-[Sample Code]()
+[Sample Code](https://github.com/MoPub-Solutions-Eng/manual-native)
 
 ## Custom Manual Integration 
 The Custom Manual approach gives publishers the ability to extract ad assets and render them manually. This approach provides an additional degree of customization but also complexity, useful for use cases where more control over ad assets or ad view is needed. Same as Manual approach, with this integration, publishers have to manually handle ad requests, ad expiring and cases where there is no fill. 
 Please do note as this is a customized approach, MoPub may not able to render fully technical support.
 
-[Sample Code]()
+[Sample Code](https://github.com/MoPub-Solutions-Eng/custom-manual-native)
 
 # Choose the Integration Type based on Ad Placement
 The first step to determine which integration type to start with is understanding how you would like to place the native ad in the app. 
@@ -56,7 +56,7 @@ An AsyncTask can be its own class, or can be bundled within an Activity. It has 
 
 INSERT IMAGE
 
-[Sample Code]()
+[Sample Code](https://github.com/MoPub-Solutions-Eng/manual-native-asynctask)
 
 ## Request ad in extended Application Class
 *Integration type consideration: Manual > Custom Manual*
@@ -66,9 +66,4 @@ Code inside the Application class is the first to run on app launches, and can r
 
     INSERT IMAGE
 
-[Sample Code]()
-
-
-
-
-
+[Sample Code](https://github.com/MoPub-Solutions-Eng/extending-application)
