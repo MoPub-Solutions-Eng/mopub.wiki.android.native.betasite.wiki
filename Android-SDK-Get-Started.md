@@ -39,13 +39,10 @@ The MoPub SDK is available via:
  - [Zipped source]() 
  - [Cloned GitHub repository]()
 
- ### **jCenter AAR (Recommended)**
+### **jCenter AAR (Recommended)**
+The MoPub SDK is available as an AAR via jCenter. To add the mopub-sdk dependency, open your project's `build.gradle` and update the `repositories` and `dependencies` blocks as follows:
     
-    [ ![Download](https://api.bintray.com/packages/mopub/mopub-android-sdk/mopub-android-sdk/images/download.svg)](https://bintray.com/mopub/mopub-android-sdk/mopub-android-sdk/_latestVersion)  
-    
-    The MoPub SDK is available as an AAR via jCenter. To add the mopub-sdk dependency, open your project's `build.gradle` and update the `repositories` and `dependencies` blocks as follows:
-    
-    ```java
+```java
     repositories {
         // ... other project repositories
         jcenter() // includes the MoPub SDK and AVID library
@@ -60,11 +57,11 @@ The MoPub SDK is available via:
             transitive = true
         }
     }
-    ```
+```
 
-    ####**SDK Modularization**
+#### **SDK Modularization**
     
-    With the modular SDK, you can choose to include specific formats to decrease overall SDK footprint in your app. To do so, include the line for any combination of components that you want in your `build.gradle` file as follows:
+With the modular SDK, you can choose to include specific formats to decrease overall SDK footprint in your app. To do so, include the line for any combination of components that you want in your `build.gradle` file as follows:
 
     ```java
     repositories {
@@ -119,7 +116,7 @@ The MoPub SDK is available via:
     
     `git clone git://github.com/mopub/mopub-android-sdk.git`
 
-## Add SDK (and dependencies) to your project
+## 2. Add SDK (and dependencies) to your project
 
 ### **(Non-jCenter) Gradle Integration**
 
@@ -155,7 +152,7 @@ dependencies {
 
 This is required in order to resolve the MoPub SDK's compile time dependency on ```com.mopub.volley:mopub-volley:1.1.0```.
 
-####**SDK Modularization**
+#### **SDK Modularization**
 Modularization is also possible from the source code directly. Open your project's ```settings.gradle``` file and add these modules in addition to your ```app```.
 
 ```
@@ -258,7 +255,7 @@ Once you’ve installed the MoPub SDK in your local maven repository you can dep
 
 Remember that if you're using Maven you'll also need to have your Android platform libraries installed in your local Maven repository. The [Maven Android SDK Deployer](https://github.com/mosabua/maven-android-sdk-deployer) is one popular tool for using Maven to build Android projects.
 
-## Update your Android Manifest
+## 3. Update your Android Manifest
 Your AndroidManifest.xml will need to be updated in order to complete the SDK integration. Add the following permissions and activity declarations according to the bundle you are integrating.
 
   Declare the following permissions:
@@ -294,6 +291,6 @@ Your AndroidManifest.xml will need to be updated in order to complete the SDK in
 1. If you're compiling against APIs below 13, you should exclude `screenSize` from the manifest entries.
 2. Make sure the `com.mopub.mobileads.MraidVideoPlayerActivity` is added to your manifest. Without it, video ads will not work correctly.
 
-## Displaying Ads
+## 4. Displaying Ads
 
 Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the [[Banner Ad|Banner Integration]] or [[Interstitial Ad|Interstitial Integration]] pages.
