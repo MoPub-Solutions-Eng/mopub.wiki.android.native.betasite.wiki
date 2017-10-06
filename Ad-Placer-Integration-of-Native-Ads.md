@@ -2,6 +2,7 @@ The Ad Placer approach is the easiest way for publisher to integrate native ads 
 
 The MoPub SDK provides a class, `MoPubAdAdapter`, that wraps your existing Adapter subclass to insert ads into a ListView, GridView, or other feed-based view that uses an implementation of Adapter (including `CursorAdapter`).
 
+For more details on other supported integration methods, please check out the [Native Ad Integration Types Overview](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Native-Ad-Integration-Types-Overview-(Draft)). 
 ## Prerequisite
 Before integrating native ads, follow the steps in our [Android Getting Started Guide]() to create a MoPub account & integrate the MoPub SDK into your project.
 Additionally, check the [Best Practices]() for guidelines on how native ads should be displayed in your app.
