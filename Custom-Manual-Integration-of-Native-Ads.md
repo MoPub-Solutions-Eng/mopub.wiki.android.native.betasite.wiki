@@ -2,7 +2,7 @@ Compare to [Manual]() approach, the Custom Manual approach for native ads gives 
 With this integration, publishers have to manually request and receive ads, handle caching, and handle cases where there is no fill. 
 Please do note as this is a non-standard and non-recommended approach, we are not able to render fully support. 
 
-For more details on other supported integration methods, please check out the [Native integration flowchart]().  
+For more details on other supported integration methods, please check out the [Native Ad Integration Types Overview](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Native-Ad-Integration-Types-Overview-(Draft)).   
 # Prerequisite
 Before integrating native ads, follow the steps in our [Android Getting Started Guide]() to create a MoPub account & integrate the MoPub SDK into your project.
 Additionally, check the [Best Practices]() for guidelines on how native ads should be displayed in your app.
