@@ -34,7 +34,7 @@ To place native ad in continuous content feed, we strongly recommend to use Ad P
 
 For specific case, like outlined in the next section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.   
 
-    INSERT IMAGE  
+ ![enter image description here](https://user-images.githubusercontent.com/6625982/31308548-fced3e42-abaa-11e7-8f2c-5f6f423c2861.png)
 
 ### Single Ad View 
 
@@ -47,13 +47,13 @@ To place native ad in a single ad slot, like what normally 300x250 banner ad is 
 ## Based on Ad Requests Mechanism 
 The second aspect to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
 
-### a) Request ad in current Activity
+### I. Request ad in current Activity
 > *Integration type consideration: Ad Placer > Manual > Custom Manual* 
 
 In a simple case where publisher just want to request and render ad in the same activity present in view, either integrations types can be leveraged here. 
 
 
-### b) Request ad in AsyncTask
+### II. Request ad in AsyncTask
 
 > *Integration type consideration: Manual > Custom Manual*
 
@@ -61,26 +61,32 @@ For publishers who are performance-minded, and have robust apps, may want to to 
 
 An AsyncTask can be its own class, or can be bundled within an Activity. It has three stages, of which the second stage performs work away from the main thread. This time away from the main thread can be used for intensive tasks. As illustrated below, publishers just need to surface back to the main thread when then instantiate their MoPubNative object. To request subsequent ads, sequentially rerun the AsyncTask. In this case, the ideal approach will be using Manual or Custom Manual integrations. 
 
-![INSERT IMAGE](https://user-images.githubusercontent.com/6625982/31266601-20d9fef8-aaa7-11e7-8dbc-a483045af0fe.png)
-
 [Sample Code](https://github.com/MoPub-Solutions-Eng/manual-native-asynctask)
 
-### c) Request Ad in Extended Application Class
+![INSERT IMAGE](https://user-images.githubusercontent.com/6625982/31266601-20d9fef8-aaa7-11e7-8dbc-a483045af0fe.png)
+
+
+
+### III. Request Ad in Extended Application Class
 
 > *Integration type consideration: Manual > Custom Manual*
 
 For publishers who want to to request ads in another activity or outside an activity, may have to leverage a global ad loader class, which is accessible from everywhere inside the app. 
 Code inside the Application class is the first to run on app launches, and can run outside an Activity via a global Context. In this sample, the ad is only requested once per app launch. To request another ad, terminate the app and relaunch it. There are basic and advanced ways to achieve this:
 
-##### Extending Application Class (Basic)
+
+
+##### a. Extending Application Class (Basic)
 Have a one-time global ad loader accessible across Activities:
-![enter image description here](https://user-images.githubusercontent.com/6625982/31266633-44370ce2-aaa7-11e7-8967-488bc4d68ad8.png)
 
 [Sample Code](https://github.com/MoPub-Solutions-Eng/extending-application)
 
+![enter image description here](https://user-images.githubusercontent.com/6625982/31266633-44370ce2-aaa7-11e7-8967-488bc4d68ad8.png)
 
-##### Extending Application Class (Advanced):
+##### b. Extending Application Class (Advanced):
  Allows to request ads across Activities on demand. The logic is reusable.
-![Advanced](https://user-images.githubusercontent.com/6625982/31266642-50003b0c-aaa7-11e7-8268-c6673cffd36e.png)
 
 [Sample Code](https://github.com/MoPub-Solutions-Eng/extending-application-advanced)
+
+![Advanced](https://user-images.githubusercontent.com/6625982/31266642-50003b0c-aaa7-11e7-8268-c6673cffd36e.png)
+
