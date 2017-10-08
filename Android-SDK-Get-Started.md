@@ -93,7 +93,7 @@ With the modular SDK, you can choose to include specific formats to decrease ove
     }
 ```
 
-To continue integration using the mopub-sdk AAR, please continue to [Updating your Android Manifest](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Android-SDK-Get-Started/_edit#step3-update-your-android-manifest) section.
+To continue integration using the mopub-sdk AAR, please continue to [Updating your Android Manifest](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Android-SDK-Get-Started/#step3-update-your-android-manifest) section.
 
 ### **Zipped Source**
 
@@ -110,7 +110,7 @@ Alternatively, you can obtain the SDK source by cloning from [MoPub Github repos
 `git clone git://github.com/mopub/mopub-android-sdk.git`
 
 ## Step2. Add SDK source (Non-jCenter AAR) to your project
-Please skip to [Step3](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Android-SDK-Get-Started/_edit#step3-update-your-android-manifest) if you are using jCenter ARR to download MoPub SDK in [Step1].	
+Please skip to [Step3](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Android-SDK-Get-Started/#step3-update-your-android-manifest) if you are using jCenter ARR to download MoPub SDK in [Step1].	
 ### **Gradle Integration**
 
 #### Add as Source
