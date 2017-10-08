@@ -95,6 +95,8 @@ With the modular SDK, you can choose to include specific formats to decrease ove
 
 To continue integration using the mopub-sdk AAR, please continue to [Updating your Android Manifest](#step3-update-your-android-manifest) section.
 
+
+
 ### **Zipped Source**
 
 The MoPub SDK is also distributed as zipped source code that you can include in your application.
@@ -103,6 +105,8 @@ The MoPub SDK is also distributed as zipped source code that you can include in 
     
 Note: this includes everything you need to serve MoPub ads.  No third party ad networks are included.
 
+
+
 ### **Cloned GitHub repository**
     
 Alternatively, you can obtain the SDK source by cloning from [MoPub Github repository](https://github.com/mopub/mopub-android-sdk):
@@ -110,7 +114,7 @@ Alternatively, you can obtain the SDK source by cloning from [MoPub Github repos
 `git clone git://github.com/mopub/mopub-android-sdk.git`
 
 ## Step2. Add SDK source (Non-jCenter AAR) to your project
-Please skip to [Step3](#step3-update-your-android-manifest) if you are using jCenter ARR to download MoPub SDK in [Step1].	
+Please skip to [Step3](#step3-update-your-android-manifest) if you are using jCenter ARR to download MoPub SDK in Step1.	
 ### **Gradle Integration**
 
 #### Add as Source
