@@ -52,7 +52,7 @@ The MoPub SDK is available as an AAR via jCenter. To add the mopub-sdk dependenc
     }
 ```
 
-##### **SDK Modularization**
+#### **Leverage SDK Modularization to reduce SDK size**
     
 With the modular SDK, you can choose to include specific formats to decrease overall SDK footprint in your app. To do so, include the line for any combination of components that you want in your `build.gradle` file as follows:
 
@@ -93,7 +93,7 @@ With the modular SDK, you can choose to include specific formats to decrease ove
     }
 ```
 
-To continue integration using the mopub-sdk AAR, please continue to [Updating your Android Manifest](https://github.com/mopub/mopub-android-sdk/wiki/Getting-Started#updating-your-android-manifest) section.
+To continue integration using the mopub-sdk AAR, please continue to [Updating your Android Manifest](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Android-SDK-Get-Started/_edit#step3-update-your-android-manifest) section.
 
 ### **Zipped Source**
 
@@ -110,7 +110,7 @@ Alternatively, you can obtain the SDK source by cloning from [MoPub Github repos
 `git clone git://github.com/mopub/mopub-android-sdk.git`
 
 ## Step2. Add SDK source (Non-jCenter AAR) to your project
-	
+Please skip to [Step3](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Android-SDK-Get-Started/_edit#step3-update-your-android-manifest) if you are using jCenter ARR to download MoPub SDK in [Step1].	
 ### **Gradle Integration**
 
 #### Add as Source
@@ -145,7 +145,7 @@ dependencies {
 
 This is required in order to resolve the MoPub SDK's compile time dependency on ```com.mopub.volley:mopub-volley:1.1.0```.
 
-##### **SDK Modularization**
+#### **Add as Source with SDK Modularization**
 Modularization is also possible from the source code directly. Open your project's ```settings.gradle``` file and add these modules in addition to your ```app```.
 
 ```groovy 
