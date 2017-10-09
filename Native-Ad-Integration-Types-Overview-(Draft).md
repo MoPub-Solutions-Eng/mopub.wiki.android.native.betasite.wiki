@@ -17,35 +17,17 @@ Please do note as this is a customized approach, MoPub may not able to render fu
 
 [Sample Code](https://github.com/MoPub-Solutions-Eng/custom-manual-native)
 
-# Choose the Integration Type for Your Native Ad 
+# Choose the Right Integration Type for Your Native Ad 
 
-To help you determine the integrations type for your native ad, we provide the following chart illustrating the use cases and corresponded approaches: 
+In order to determine the native ad integration type for your app, we provide the following chart to walk you through the decision process, which outlined two aspects for you to consider. Based on your ideal: 
+
+ - [Ad Request Mechanism](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Native-Ad-Integration-Types-Overview-(Draft)#based-on-your-ad-request-mechanism) 
+ - [Ad Presentation](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Native-Ad-Integration-Types-Overview-(Draft)#based-on-your-ad-presentation) 
+ 
  ![enter image description here](https://user-images.githubusercontent.com/6625982/31266512-adba1412-aaa6-11e7-9cd3-b80d3ec98bac.png)
-which outlined two aspects for you to consider - your ideal ad placement and ad request mechanism.
 
-## Based on Your Ad Presentation
-The first aspect to determine which integration type to start with is understanding how you would like to place the native ad in the app. 
-
-### In-Feed Ad View 
-
-> *Integration type consideration: Ad Placer > Manual > Custom Manual*
-
-To place native ad in continuous content feed, we strongly recommend to use Ad Placer integration, having the SDK handle everything for you. As mentioned in previous section, the SDK provides pre-built adapters to facilitating placing ad in List, Recycler or Grid view, or you can build own adapter to place in your custom stream.  
-
-For specific case, like outlined in the next section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.   
-
- ![enter image description here](https://user-images.githubusercontent.com/6625982/31308548-fced3e42-abaa-11e7-8f2c-5f6f423c2861.png)
-
-### Single Ad View 
-
-> *Integration type consideration: Manual > Custom Manual*
-
-To place native ad in a single ad slot, like what normally 300x250 banner ad is placed, we recommend to use Manual integration.      
-
-    INSERT IMAGE
-
-## Based on Your Ad Requests Mechanism 
-The second aspect to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
+## Based on Your Ad Request Mechanism 
+The first aspect to determine integration type is to ask yourself - how do you want to request your native ads in your app: 
 
 ### I. Request ad in current Activity
 > *Integration type consideration: Ad Placer > Manual > Custom Manual* 
@@ -89,4 +71,26 @@ Have a one-time global ad loader accessible across Activities:
 [Sample Code](https://github.com/MoPub-Solutions-Eng/extending-application-advanced)
 
 ![Advanced](https://user-images.githubusercontent.com/6625982/31266642-50003b0c-aaa7-11e7-8268-c6673cffd36e.png)
+
+## Based on Your Ad Presentation
+The second aspect to determine which integration type is to ask yourself - how do you want to present your ad the app:
+
+### In-Feed Ad View 
+
+> *Integration type consideration: Ad Placer > Manual > Custom Manual*
+
+To place native ad in continuous content feed, we strongly recommend to use Ad Placer integration, having the SDK handle everything for you. As mentioned in previous section, the SDK provides pre-built adapters to facilitating placing ad in List, Recycler or Grid view, or you can build own adapter to place in your custom stream.  
+
+For specific case, like outlined in the next section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.   
+
+ ![enter image description here](https://user-images.githubusercontent.com/6625982/31308548-fced3e42-abaa-11e7-8f2c-5f6f423c2861.png)
+
+### Single Ad View 
+
+> *Integration type consideration: Manual > Custom Manual*
+
+To place native ad in a single ad slot, like what normally 300x250 banner ad is placed, we recommend to use Manual integration.      
+
+    INSERT IMAGE
+
 
