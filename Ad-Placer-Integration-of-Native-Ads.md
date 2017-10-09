@@ -163,52 +163,8 @@ To test your implementation, you can also use the following test ad unit ID:
 **11a17b188668469fb0412708c3d16813**  
 It will always return a static MoPub native creative.
 
-To load all-new ads into the stream you can call `MoPubAdAdapter.refreshAds()`. Sample code:
-```java
-private ListView mListView;
-private MoPubAdAdapter mAdAdapter;
-private static final String MY_AD_UNIT_ID = "myAdUnitId";
+To load all-new ads into the stream you can call `MoPubAdAdapter.refreshAds()`.
 
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    // Set up your adapter as usual.
-    Adapter myAdapter;
-
-    // Set up a ViewBinder and MoPubStaticNativeAdRenderer as above.
-    ViewBinder viewBinder = new ViewBinder.Builder(R.layout.native_ad_layout)
-            .mainImageId(R.id.native_ad_main_image)
-            .iconImageId(R.id.native_ad_icon_image)
-            .titleId(R.id.native_ad_title)
-            .textId(R.id.native_ad_text)
-            .privacyInformationIconImageId(R.id.native_ad_privacy_information_icon_image)
-            .addExtra("sponsoredText", R.id.sponsored_text)
-            .addExtra("sponsoredImage", R.id.sponsored_image)
-            .build();
-
-    // Set up the positioning behavior your ads should have.
-    MoPubNativeAdPositioning.MoPubServerPositioning adPositioning =
-          MoPubNativeAdPositioning.serverPositioning();
-    MoPubStaticNativeAdRenderer adRenderer = new MoPubStaticNativeAdRenderer(viewBinder);
-
-    // Set up the MoPubAdAdapter
-    mAdAdapter = new MoPubAdAdapter(this, myAdapter, myAdPositioning);
-    mAdAdapter.registerAdRenderer(adRenderer);
-
-    myListView.setAdapter(mAdAdapter);
-}
-
-@Override
-public void onResume() {
-    // Set up your request parameters
-    myRequestParameters = RequestParameters.Builder()
-            .keyWords("my targeting keywords")
-            .build();
-
-    // Request ads when the user returns to this activity.
-    mAdAdapter.loadAds(MY_AD_UNIT_ID, myRequestParameters);
-    super.onResume();
-}
-```
 ---
 ### 5.  Destroy the MoPubAdAdapter
 The `MoPubAdAdapter` must be destroyed when its hosting Activity is destroyed. You should destroy the adapter in the life-cycle method that is the opposite of the method used to create the adapter. If you created the adapter in `Activity.onCreate()`, you should destroy it in `Activity.onDestroy()`. If you created the adapter in `Activity.onResume()`, you should destroy it in `Activity.onPause()`.
