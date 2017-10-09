@@ -23,7 +23,7 @@ To help you determine the integrations type for your native ad, we provide the f
  ![enter image description here](https://user-images.githubusercontent.com/6625982/31266512-adba1412-aaa6-11e7-9cd3-b80d3ec98bac.png)
 which outlined two aspects for you to consider - your ideal ad placement and ad request mechanism.
 
-## Based on Ad Placement
+## Based on Your Ad Presentation
 The first aspect to determine which integration type to start with is understanding how you would like to place the native ad in the app. 
 
 ### In-Feed Ad View 
@@ -44,7 +44,7 @@ To place native ad in a single ad slot, like what normally 300x250 banner ad is 
 
     INSERT IMAGE
 
-## Based on Ad Requests Mechanism 
+## Based on Your Ad Requests Mechanism 
 The second aspect to determine which integration type to start with is understanding how you would like to request the native ad in your app. 
 
 ### I. Request ad in current Activity
