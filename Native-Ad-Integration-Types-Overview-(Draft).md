@@ -81,7 +81,7 @@ The second aspect to determine which integration type is to ask yourself - how d
 
 To place native ad in continuous content feed, we strongly recommend to use Ad Placer integration, having the SDK handle everything for you. As mentioned in previous section, the SDK provides pre-built adapters to facilitating placing ad in List, Recycler or Grid view, or you can build own adapter to place in your custom stream.  
 
-For specific case, like outlined in the next section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.   
+For some cases, like requiring specific ad request mechanism outlined in the previous section, you might consider to use Manual or Custom Manual integrations to request few single ad views and inject them into your own layout to achieve the same effect.   
 
  ![enter image description here](https://user-images.githubusercontent.com/6625982/31308548-fced3e42-abaa-11e7-8f2c-5f6f423c2861.png)
 
