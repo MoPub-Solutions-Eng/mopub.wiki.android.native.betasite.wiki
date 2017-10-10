@@ -1,5 +1,5 @@
 ## Featured
-* [MoPub Official Sample App (using AdPlacer)](https://github.com/mopub/mopub-android-sdk/tree/master/mopub-sample/src/main/java/com/mopub/simpleadsdemo)
+* [AdPlacer Integration](https://github.com/MoPub-Solutions-Eng/adplacer-recyclerview)
 * [Manual Integration](https://github.com/MoPub-Solutions-Eng/manual-native)
 
 
