@@ -1,5 +1,5 @@
 ## Featured
-* [AdPlacer Integration](https://github.com/MoPub-Solutions-Eng/adplacer-recyclerview)
+* [AdPlacer Integration (with RecyclerView)](https://github.com/MoPub-Solutions-Eng/adplacer-recyclerview)
 * [Manual Integration](https://github.com/MoPub-Solutions-Eng/manual-native)
 
 
