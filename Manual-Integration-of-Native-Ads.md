@@ -194,9 +194,6 @@ Native video is currently in private beta. For more information about using MoPu
 
 The process for inserting manual native video ads is similar, you should have completed the native static ad integration above before starting this. With the addition of native video, AdapterHelper was modified to use the renderers instead of the ViewBinder that is passed in. Right before declaring the `MoPubStaticNativeAdRenderer`, add the `MoPubVideoNativeAdRenderer` as outlined below.
 
-```
-<Elaborate on how video failures triggers main image to load>
-```
 To test your implementation, use the following test ad unit ID: 
 **02a2d288d2674ad09f3241d46a44356e**
 It will always return a MoPub native video creative.
@@ -224,13 +221,13 @@ As an example, [this]() layout contains one MediaLayout (for the video), two Tex
 
 2. Create a `MediaViewBinder` object specifying the binding between your layout XML and the ad's content.
 ```java
-mediaViewBinder = new MediaViewBinder.Builder(R.layout.native_video_layout)
+mediaViewBinder = new MediaViewBinder.Builder(R.layout.native_ad_video_view)
                 .mediaLayoutId(R.id.native_ad_video_view)
                 .iconImageId(R.id.native_ad_icon_image)
                 .privacyInformationIconImageId(R.id.native_ad_daa_icon_image)
                 .titleId(R.id.native_ad_title)
                 .textId(R.id.native_ad_text)
-                .callToActionId(R.id.native_video_cta_btn)
+                .callToActionId(R.id.native_ad_video_cta_btn)
                 .build();
 ```
 
@@ -240,7 +237,6 @@ mediaViewBinder = new MediaViewBinder.Builder(R.layout.native_video_layout)
 3. Create a `MoPubVideoNativeAdRenderer` object and register it with the `MoPubNative` instance. **Note: The video renderer must be declared before the `MoPubStaticNativeAdRenderer`.**
 ```java
 moPubNative.registerAdRenderer(new MoPubVideoNativeAdRenderer(mediaViewBinder));
-
 moPubNative.registerAdRenderer(new MoPubStaticNativeAdRenderer(viewBinder));
 ```
 
