@@ -8,7 +8,6 @@ Welcome to the wiki for MoPub Native Ad Integration for Android! Some pages are 
   * [Custom Manual](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Custom-Manual-Integration-of-Native-Ads)
 * Mediation
   * [Supported Partners](https://www.mopub.com/resources/supported-mediation-partners/)
-  * [Mediation: Get Started](https://github.com/MoPub-Solutions-Eng/mopubwiki.beta/wiki/Mediation-Get-Started)
   * [Mediate Native Ad](https://github.com/mopub/mopub-android-sdk/wiki/Integrating-Native-Third-Party-Ad-Networks)
   * [Mediate AdMob](https://www.mopub.com/resources/docs/mopub-network-mediation/admob-native/)
   * [Mediate MoPub in AdMob](https://www.mopub.com/resources/docs/mediating-mopub-through-google/)
