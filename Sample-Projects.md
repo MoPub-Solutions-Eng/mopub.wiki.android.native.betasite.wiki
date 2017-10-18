@@ -1,6 +1,7 @@
 ## Featured
 * [AdPlacer Integration (with RecyclerView)](https://github.com/MoPub-Solutions-Eng/adplacer-recyclerview)
 * [Manual Integration](https://github.com/MoPub-Solutions-Eng/manual-native)
+* Mediating AdMob and Facebook 
 
 
 ## Advanced
