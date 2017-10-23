@@ -2,7 +2,7 @@
 MoPub provides the following three types of approaches to integrate native ads. They have different degrees of convenience and flexibility.
 
 ## Ad Placer integration
-This approach uses the MoPubStreamAdPlacer to facilitate loading native ads into an app's content stream (i.e. a scrolling list). The MoPub SDK provides a MoPubAdAdapter and a MoPubRecyclerAdapter that wrap your existing adapter subclasses to insert ads into a ListView and RecyclerView, respectively. This approach has the advantage of letting the MoPub SDK handle automatically requesting new ads when needed, inserting them into the stream of content, and handling impression tracking and clicks.
+This approach uses the MoPubStreamAdPlacer to facilitate loading native ads into an app's content stream (i.e. a scrolling list). The MoPub SDK provides a MoPubAdAdapter and a MoPubRecyclerAdapter that wrap your existing adapter subclasses to insert ads into a ListView and RecyclerView, respectively. This approach has the advantage of letting the MoPub SDK handle automatically requesting new ads when needed, inserting them into the stream of content, and handling impression tracking and clicks. By default, three native ads will be requested and cached initially, then the SDK will request one at a time as a user scrolls through the feed. Each ad's expiration time starts once the ad is loaded/cached, after 4 hours the SDK will mark these ads for clean up by the OS.
 
 [Sample Code](https://github.com/mopub/mopub-android-sdk/tree/master/mopub-sample/src/main/java/com/mopub/simpleadsdemo)
  
