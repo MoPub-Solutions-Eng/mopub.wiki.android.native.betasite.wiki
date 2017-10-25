@@ -8,4 +8,4 @@ This document outlines the high level steps for native ads integration:
 
 * **Step 4:** Follow the following integration guides and pick a suitable approach for your app: [Ad Placer](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Ad-Placer-Integration-of-Native-Ads), [Manual](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Manual-Integration-of-Native-Ads), or [Custom Manual](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Custom-Manual-Integration-of-Native-Ads).  [Code samples](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Code-Samples) are available for references.
 
-* **Step 5:** Test, test, test. Visit the [FAQ](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/FAQ), or reach out to your MoPub AM if you have any questions. 
+* **Step 5:** Test, test, test. Visit the [Testing Guide](https://www.mopub.com/resources/docs/mopub-ui-account-setup/before-you-get-started/) and [FAQ](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/FAQ), or reach out to your MoPub AM if you have any questions. 
