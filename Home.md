@@ -14,4 +14,5 @@ Welcome to the wiki for MoPub Native Ad Integration for Android! Some pages are 
   * [Custom Event: Get Started](https://github.com/mopub/mopub-android-sdk/wiki/Custom-Events)
     * [Custom Event for Native Ad](https://github.com/mopub/mopub-android-sdk/wiki/Native-Custom-Event-Development)
 * [Sample Projects](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Sample-Projects)
+* [Test](https://www.mopub.com/resources/docs/mopub-ui-account-setup/before-you-get-started/)
 * [FAQ](https://github.com/MoPub-Solutions-Eng/mopubwiki.beta/wiki/FAQ)
