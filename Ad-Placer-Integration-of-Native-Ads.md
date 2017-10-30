@@ -106,7 +106,7 @@ MoPubNativeAdPositioning.MoPubServerPositioning adPositioning =
 ```
 
 #### Client-side Positioning
-We strongly recommend using server side positioning. However, the SDK does support setting positioning directly in the client. To set up client positioning:
+We strongly recommend using server side positioning. However, the SDK does support setting positioning directly in the client. In this case, the position setting on ad unit page will be ignored. To set up client positioning:
 1. Create an `MoPubClientPositioning` object
 ```java
 MoPubClientPositioning adPositioning = MoPubNativeAdPositioning.clientPositioning();
