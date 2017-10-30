@@ -109,13 +109,13 @@ MoPubNativeAdPositioning.MoPubServerPositioning adPositioning =
 We strongly recommend using server side positioning. However, the SDK does support setting positioning directly in the client. To set up client positioning:
 1. Create an `MoPubClientPositioning` object
 ```java
-MoPubClientPositioning positioning = MoPubNativeAdPositioning.clientPositioning();
+MoPubClientPositioning adPositioning = MoPubNativeAdPositioning.clientPositioning();
 ```
 2. If you want ads to appear at certain fixed positions within your feed, use `addFixedPosition`
 ```java
-positioning.addFixedPosition(1);
-positioning.addFixedPosition(3);
-positioning.addFixedPosition(7);
+adPositioning.addFixedPosition(1);
+adPositioning.addFixedPosition(3);
+adPositioning.addFixedPosition(7);
 ```
 3. Use `enableRepeatingPositions` to instruct adapter insert ads at the specified interval as more items are loaded into your feed
 ```java
