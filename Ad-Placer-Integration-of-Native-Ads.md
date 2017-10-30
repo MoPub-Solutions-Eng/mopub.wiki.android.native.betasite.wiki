@@ -95,11 +95,15 @@ MoPubStaticNativeAdRenderer adRenderer = new MoPubStaticNativeAdRenderer(viewBin
 Next, you’ll need to define where in your feed you’d like ads to appear using the  MoPubNativeAdPositioning class. It provides sever-side and client-side positioning approaches:
 
 #### Server-side Positioning (Recommended)
- You can specify positions in the feed where you always want to display ads and set the interval at which ads should appear in the MoPub native ad unit settings page. Once you've updated your [settings in the UI](https://www.mopub.com/resources/docs/mopub-ui-account-setup/native-ads-location-control/), set up the `MoPubNativeAdPositioning.MoPubServerPositioning` object:
+ You can specify positions in the feed where you always want to display ads and set the interval at which ads should appear in the MoPub native ad unit settings page. Once you've updated your [settings in the UI](https://www.mopub.com/resources/docs/mopub-ui-account-setup/native-ads-location-control/) as below:
+![](https://user-images.githubusercontent.com/6625982/32171284-99579822-bdb2-11e7-9bed-2e7cd34a7fef.png)
+
+then you have to set up the `MoPubNativeAdPositioning.MoPubServerPositioning` object:
 ```java
 MoPubNativeAdPositioning.MoPubServerPositioning adPositioning =
       MoPubNativeAdPositioning.serverPositioning();
 ```
+
 #### Client-side Positioning
 We strongly recommend using server side positioning. However, the SDK does support setting positioning directly in the client. To set up client positioning:
 1. Create an `MoPubClientPositioning` object
