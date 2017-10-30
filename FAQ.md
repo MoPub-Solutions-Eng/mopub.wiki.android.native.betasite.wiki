@@ -1,1 +1,3 @@
-Please refer to MoPub site for searching more informations: https://www.mopub.com/resources/docs
+Coming soon...
+
+Please refer to MoPub site for existing FAQ and searching for more information: https://www.mopub.com/resources/docs
