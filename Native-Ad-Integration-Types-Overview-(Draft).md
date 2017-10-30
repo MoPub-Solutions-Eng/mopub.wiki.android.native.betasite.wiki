@@ -9,14 +9,14 @@ This approach uses the MoPubStreamAdPlacer to facilitate loading native ads into
 ## Manual integration
 This approach is suitable for when the native ad placement is a single view, or in a content stream but when specific flexibility cannot be fulfilled by using the Ad Placer approach. With this method, you will use the MoPubNative class to request and load ads. The MoPub SDK provides an AdapterHelper that you can use to retrieve a pre-populated view containing the rendered ad content and required tracking events. That allows you to easily add the ad view into your parent view. However, publishers have to manually handle ad requests, ad expiration, and cases when there are no fills.
 
-[Sample Code](https://github.com/MoPub-Solutions-Eng/manual-native)
+[Sample Code](https://github.com/MoPub-Solutions-Eng/manual-native/blob/master/app/src/main/java/com/example/vchau/androidmanualnativestatic/MainActivity.java)
 
 ## Custom Manual integration 
 The Custom Manual approach gives publishers the ability to extract ad assets and render them manually. This approach provides an additional degree of customization, and is useful for cases where more control over ad assets or ad view is needed. Same as the Manual approach, with this integration, publishers have to manually handle ad requests, ad expiring and cases where there is no fill. 
 
 As this is a customized approach, MoPub may not be able to provide technical support.
 
-[Sample Code](https://github.com/MoPub-Solutions-Eng/custom-manual-native)
+[Sample Code](https://github.com/MoPub-Solutions-Eng/custom-manual-native/blob/master/app/src/main/java/mopub/com/androidcustommanualnativestatic/MainActivity.java)
 
 # Choose the right integration type 
 
