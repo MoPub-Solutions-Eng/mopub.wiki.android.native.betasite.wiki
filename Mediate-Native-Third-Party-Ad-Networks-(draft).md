@@ -1,4 +1,4 @@
-The MoPub SDK can mediate any native ad network SDK through our custom events capabilities. As a developer, this allows you to serve ads from multiple networks. In order to mediate third party native ads, you must have already [[integrated MoPub native ads|Native Ads Integration]].
+The MoPub SDK can mediate any native ad network SDK through our custom events capabilities. As a developer, this allows you to serve ads from multiple networks. In order to mediate third party native ads, you must have already [[integrated MoPub native ads|Native-Ad-Get-Started]].
 
 Note: Please refer to our [network supported page](http://www.mopub.com/resources/supported-mediation-partners/) for certified versions
 
@@ -7,8 +7,18 @@ To set up native integration for a different network, see our documentation on [
 # Native Third-Party Integration Guide
 
 #### 1. Set up a Third-Party Network in your MoPub Account
-- **Add a Built-in Network**
-- **Add a Custom Native Network**
+ - **Add a Built-in Network**
+	 - Navigate to the Networks section of your UI, select the “Add A Network”. 
+	 -  Choose your desired network
+	 -  Enter your network's ad unit id in the field provided.
+ - **Add a Custom Native Network**
+	 - Navigate to the Networks section of your UI, select the “Add A Network” > Custom Native Network. 
+	 -  Name your custom network
+	 -  Enter your network's custom event class name and custom event data in the fields
+
+Note: MoPub will automatically initiate the custom event class names, make sure the naming convention and location in the app match exactly what is listed above. 
+
+#### 1. (Optional) Set up Revenue Reporting
 
 #### 2. Add the adapter (custom event) files to your project
 Add a package folder named ‘nativeads’ into `com.mopub` under your app’s `src/` directory as below:
@@ -128,3 +138,14 @@ To ensure your native ad views are laid out as intended, create and register the
 
 #### 5. You're good to go!
 Be sure to set up corresponding network campaigns and target the proper ad units in your MoPub account. For additional questions, take a look at our [Support Center](http://www.mopub.com/resources/docs/).
+
+#### Migrating Custom Native Network to Build-in Network
+
+
+https://www.mopub.com/resources/docs/mopub-network-mediation/setting-up-ad-networks/
+
+https://www.mopub.com/resources/docs/mopub-network-mediation/writing-custom-events-for-non-supported-networks-android/
+
+https://www.mopub.com/resources/docs/mopub-network-mediation/
+
+https://www.mopub.com/resources/docs/mopub-network-mediation/admob-native/
