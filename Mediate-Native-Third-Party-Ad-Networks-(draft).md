@@ -1,11 +1,5 @@
 The MoPub SDK can mediate any native ad network SDK through our custom events capabilities. As a developer, this allows you to serve ads from multiple networks. In order to mediate third party native ads, you must have already [[integrated MoPub native ads|Native Ads Integration]].
 
-We offer 'plug-and-play' native ad integrations for the following networks:
-
-* **[Facebook Audience Network](https://developers.facebook.com/docs/audience-network/)**
-* **[Flurry](https://developer.yahoo.com/flurry/docs/publisher/)**
-* **[AdMob](https://firebase.google.com/docs/admob/android/quick-start)**
-
 Note: Please refer to our [network supported page](http://www.mopub.com/resources/supported-mediation-partners/) for certified versions
 
 To set up native integration for a different network, see our documentation on [[Custom Events]].
@@ -13,30 +7,18 @@ To set up native integration for a different network, see our documentation on [
 # Native Third-Party Integration Guide
 
 #### 1. Set up a Third-Party Network in your MoPub Account
+- **Add a Built-in Network**
+- **Add a Custom Native Network**
 
-Facebook Audience Network Native Ads should be set up as custom native networks in your MoPub account. Instructions can be found on our Support Site:
+#### 2. Add the adapter (custom event) files to your project
+Add a package folder named ‘nativeads’ into `com.mopub` under your app’s `src/` directory as below:
+![enter image description here](https://user-images.githubusercontent.com/6625982/32187173-1e78c43c-bddf-11e7-8daa-a8fe82a5cf43.png)
 
-* [Integrating Facebook Using Custom Events](http://www.mopub.com/how-to-integrate-fb-audience-network-using-custom-events/)
 
-Other Third-party networks should also be set up as custom native networks in a similar fashion.
-
-#### 2. Add the custom event files to your project
-
-- **Integrating using the SDK AAR**
-	Integrating using the AAR, the folder for ‘nativeads’ will not exist in your project files. Add the folder ‘nativeads’ into `com.mopub` under your app’s `src/` directory and copy the adapters from [extras/com/mopub/nativeads](https://github.com/mopub/mopub-android-sdk/tree/master/extras/src/com/mopub/nativeads) that you want to include into the folder.
-
-- **Integrating using the SDK Source**
-	The [extras/com/mopub/nativeads](https://github.com/mopub/mopub-android-sdk/tree/master/extras/src/com/mopub/nativeads) folder contains a set of custom events; simply copy the ones you want into `com.mopub.nativeads` into your app’s `src/` directory.
+and copy the adapters from [extras/com/mopub/nativeads](https://github.com/mopub/mopub-android-sdk/tree/master/extras/src/com/mopub/nativeads) folder which contains a set of custom events; simply copy the ones you want into your `com.mopub.nativeads` under your app’s `src/` directory.
 
 If you don't have the extras folders in your SDK, you will need to clone the MoPub SDK repo:
-
 `git clone https://github.com/mopub/mopub-android-sdk.git`
-
-Currently, our SDK supports the following third-party ad networks:
-
-* Facebook Audience Network (`FacebookNative.java`)
-* Flurry (`FlurryCustomEventNative.java`)
-* AdMob (`GooglePlayServicesNative.java`)
 
 #### 3. Link the third-party SDKs
 
@@ -56,7 +38,8 @@ dependencies {
 To ensure your native ad views are laid out as intended, create and register the appropriate renderer for each network. Don't forget the default `MoPubStaticNativeAdRenderer`. This varies on your integration. You only need to register the renderers once, and you should choose the most appropriate class to call it on. We recommend that you use the `MoPubRecyclerAdapter`.
 
 **Creating the renderers:**
-```
+
+```java
         // Some third party SDKs rely on the MoPub renderer as a default renderer.
         final MoPubStaticNativeAdRenderer staticAdRender = new MoPubStaticNativeAdRenderer(
                 new ViewBinder.Builder(R.layout.native_ad_list_item)
@@ -115,22 +98,22 @@ To ensure your native ad views are laid out as intended, create and register the
 **There are a few ways to use the MoPub Native SDK. Only choose one of these for your integration.**
 
 - Our recommendation is that you use `RecyclerView` with `MoPubRecyclerAdapter`:
-```
+```java
         MoPubRecyclerAdapter classThatRegistersAdRenderers = new MoPubRecyclerAdapter(...);
 ```
 
 - If you're using the `MoPubStreamAdPlacer`:
-```
+```java
         MoPubStreamAdPlacer classThatRegistersAdRenderers = new MoPubStreamAdPlacer(...);
 ```
 
 - If you're using the `MoPubAdAdapter`:
-```
+```java
         MoPubAdAdapter classThatRegistersAdRenderers = new MoPubAdAdapter(...);
 ```
 
 - If you're using `MoPubNative` for manual integration:
-```
+```java
         MoPubNative classThatRegistersAdRenderers = new MoPubNative(...);
 ```
 
