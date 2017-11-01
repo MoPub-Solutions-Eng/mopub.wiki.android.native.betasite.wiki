@@ -101,16 +101,3 @@ privacyInformationIconImageView.setOnClickListener(new View.OnClickListener() {
 
 ```
 **Important:** To refresh or render a new ad into the same view, make sure to call `StaticNativeAd.clear()` on your ad view before attaching the new view. This will clear the state associated with the view. Then, call `StaticNativeAd.prepare()` for impression and click registration.
-
-
-
-# Native Video
-
-# More Resources
-- Android Getting Started Guide
-- Best Practices
-- Code Samples
-- FAQ
-- AdPlacer Integration
-- Manual Integration
-- Mediation
