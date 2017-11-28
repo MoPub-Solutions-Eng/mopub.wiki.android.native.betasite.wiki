@@ -11,5 +11,5 @@ Welcome to the wiki for MoPub Native Ad integration on Android! To get started, 
   * [Mediate AdMob (external)](https://www.mopub.com/resources/docs/mopub-network-mediation/admob-native/)
   * [Mediate MoPub from AdMob (external)](https://www.mopub.com/resources/docs/mediating-mopub-through-google/)
 * [Sample Projects](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Sample-Projects)
-* [Test your implementation](https://www.mopub.com/resources/docs/mopub-ui-account-setup/before-you-get-started/)(external)
+* [Test your implementation (external)](https://www.mopub.com/resources/docs/mopub-ui-account-setup/before-you-get-started/)
 * [FAQ](https://github.com/MoPub-Solutions-Eng/mopubwiki.beta/wiki/FAQ)
