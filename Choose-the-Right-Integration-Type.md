@@ -1,7 +1,7 @@
 In order to determine the right native ad integration for your app, the below decision tree can be referenced: 
 
  - [Ad Request Mechanism](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Choose-the-Right-Integration-Type#based-on-your-ad-request-mechanism) 
- - [#based-on-ad-presentation) 
+ - [https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Choose-the-Right-Integration-Type#based-on-ad-presentation) 
  
  ![enter image description here](https://user-images.githubusercontent.com/6625982/31266512-adba1412-aaa6-11e7-9cd3-b80d3ec98bac.png)
 
