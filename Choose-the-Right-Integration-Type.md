@@ -62,6 +62,6 @@ For cases where there is a mix of a content stream and specific requirements for
 
 > *Integration type consideration: Manual > Custom Manual*
 
-To place native ad in a single ad slot, like a regular 300x250 banner ad, we recommend using the Manual approach. Via AdapterHelper, the SDK will return a pre-populated ad view with trackers integrated, so you can display that at a desired place.      
+To place native ad in a single ad slot, like a regular 300x250 banner ad or a fullscreen ad, we recommend using the Manual approach. Via AdapterHelper, the SDK will return a pre-populated ad view with trackers integrated, so you can display that at a desired place.      
 
  ![enter image description here](https://user-images.githubusercontent.com/6625982/33660466-d71e0244-dabe-11e7-8929-4a9a2ee95100.png)
