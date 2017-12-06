@@ -1,4 +1,3 @@
-# Integration types overview
 MoPub provides the following three types of approaches to integrate native ads. They have different degrees of convenience and flexibility.
 
 ## Ad Placer integration
