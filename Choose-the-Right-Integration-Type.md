@@ -1,7 +1,12 @@
+In the [Native Ad Integration Types Overview](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Native-Ad-Integration-Types-Overview), we introduced three integration types: 
+  * [Ad Placer](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Ad-Placer-Integration-of-Native-Ads)
+  * [Manual](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Manual-Integration-of-Native-Ads)
+  * [Custom Manual](https://github.com/MoPub-Solutions-Eng/mopubwiki.github.io/wiki/Custom-Manual-Integration-of-Native-Ads)
+
 In order to determine the right native ad integration for your app, the below decision tree can be referenced: 
 
- - [Ad Request Mechanism](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Choose-the-Right-Integration-Type#based-on-your-ad-request-mechanism) 
- - [Ad Presentation](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Choose-the-Right-Integration-Type#based-on-ad-presentation) 
+ - [Based on Your Ad Request Mechanism](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Choose-the-Right-Integration-Type#based-on-your-ad-request-mechanism) 
+ - [Based on Your Ad Presentation](https://github.com/MoPub-Solutions-Eng/mopub.wiki.android.native.betasite/wiki/Choose-the-Right-Integration-Type#based-on-ad-presentation) 
  
  ![enter image description here](https://user-images.githubusercontent.com/6625982/31266512-adba1412-aaa6-11e7-9cd3-b80d3ec98bac.png)
 
