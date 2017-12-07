@@ -50,7 +50,7 @@ Have a one-time global ad loader accessible across Activities:
 
 ![Advanced](https://user-images.githubusercontent.com/6625982/31266642-50003b0c-aaa7-11e7-8268-c6673cffd36e.png)
 
-## Based on ad presentation
+## Based on Your Ad Presentation
 If you do not want to orient your decision process around the ad request, you can approach it from the ad presentation perspective.
 
 ### In-Feed Ad View 
